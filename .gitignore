@@ -1,5 +1,6 @@
 # Full thermodynamic partitions and local calculations
 /data/thermodynamics/
+.multithermo-downloads/
 /results/
 *.partial
 *.tmp

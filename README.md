@@ -4,7 +4,7 @@
 
 MultiThermo-100M provides COSMO-RS predictions of activity coefficients and Gibbs energies for liquid mixtures. To study the effect of adding a component, researchers can compare a mixture with its subsystems at the same temperature and the same mole ratios of the shared components.
 
-[Methods](methods/README.md) · [Dataset](data/README.md) · [Examples](examples/README.md) · [Benchmarks](benchmarks/README.md) · [Results](#results-at-a-glance) · [Paper figures](#paper-figures) · [Directory map](#directory-map)
+[Methods](methods/README.md) · [Dataset](data/README.md) · [Downloads](#downloads) · [Examples](examples/README.md) · [Benchmarks](benchmarks/README.md) · [Results](#results-at-a-glance) · [Paper figures](#paper-figures) · [Directory map](#directory-map)
 
 ![MultiThermo-100M links quaternary mixtures to their ternary and binary subsystems for thermodynamic validation, model evaluation, and solvent selection.](docs/figures/figure_1.png)
 
@@ -45,11 +45,19 @@ Composition counts are per system and temperature. The additional compositions a
 
 The [thermodynamic properties](data/README.md#properties-and-units) include activities, activity coefficients, excess chemical potentials, molar excess Gibbs energies, and molar Gibbs energies of mixing. The calculations assume a homogeneous liquid and use pure liquids at the same temperature as reference states. Some mixtures may be unstable as a single liquid phase.
 
-### Data access
+## Downloads
 
 The [four-compound example](examples/data/) contains **3,790 states** covering all 15 nonempty combinations of water, methanol, ethanol, and acetone. The [molecular catalogue](data/metadata/molecules.csv), [50 COSMO surfaces](data/cosmo/), [composition templates](data/metadata/compositions.parquet), and [benchmark splits](benchmarks/reference/splits/) cover the full study.
 
-The **full Parquet tables** occupy approximately 28 GiB and are stored separately. If you have the tables, set `MULTITHERMO_DATA` to the directory containing `thermodynamics/`. See [Reading the full data](data/README.md#reading-the-full-data) for the layout and compatible PyArrow versions. The [calculation methods](methods/README.md) also describe how to regenerate selected systems or the full dataset from the supplied surfaces.
+The [full dataset on GitHub Releases](https://github.com/JinlinYY/MultiThermo-100M/releases/tag/v1.0.0) contains **107,647,125 states** in 176 independent ZIP files (28.02 GiB). Choose [pure and binary states](https://github.com/JinlinYY/MultiThermo-100M/releases/download/v1.0.0/MultiThermo-100M-pure-binary.zip) for a first study, or select [ternary and quaternary states by temperature](data/downloads.md).
+
+From the repository root, run the following command to download and verify the complete dataset. Python 3.9 or later is sufficient for the download.
+
+```bash
+python data/download.py --all
+```
+
+The [data guide](data/README.md#download-and-verify) explains how to select a subset, resume a transfer, and check the [SHA-256 manifest](https://github.com/JinlinYY/MultiThermo-100M/releases/download/v1.0.0/MultiThermo-100M-SHA256SUMS.txt). If you keep the tables elsewhere, set `MULTITHERMO_DATA` to the directory containing `thermodynamics/`. The [calculation methods](methods/README.md) describe how to regenerate the properties from the supplied surfaces.
 
 ## Reproduce the example
 
@@ -97,11 +105,11 @@ Expand a section to browse the first three directory levels. Each folder name op
 <details>
 <summary>data/ — Molecular structures, composition grids, and validation records</summary>
 
-[Browse data/](data/) · [Data dictionary](data/README.md)
+[Browse data/](data/) · [Download and verify](data/README.md#download-and-verify) · [Data dictionary](data/README.md#properties-and-units)
 
 - [cosmo/](data/cosmo/) — COSMO surfaces for the 50 compounds.
 - [metadata/](data/metadata/) — [Molecules](data/metadata/molecules.csv), [systems](data/metadata/systems.parquet), [temperatures](data/metadata/temperatures.parquet), [compositions](data/metadata/compositions.parquet), and [subsystem projections](data/metadata/projection_templates.parquet).
-- [validation/](data/validation/) — [Partition counts](data/validation/partitions.csv), [off-grid calculations](data/validation/off_grid.parquet), and [repeated states](data/validation/replicates.parquet).
+- [validation/](data/validation/) — [Archive checksums](data/validation/archives.csv), [partition counts](data/validation/partitions.csv), [off-grid calculations](data/validation/off_grid.parquet), and [repeated states](data/validation/replicates.parquet).
 
 </details>
 
@@ -189,7 +197,7 @@ Expand a section to browse the first three directory levels. Each folder name op
 
 [Browse tests/](tests/) · [Numerical checks](docs/reproducibility.md#check-the-numbers)
 
-The [state tests](tests/test_states.py) use the supplied example and molecular surfaces. The [benchmark tests](benchmarks/test_protocol.py) also require calculated predictions and model weights.
+The [state tests](tests/test_states.py) use the supplied example and molecular surfaces. The [download tests](tests/test_download.py) check the published file counts, subset selection, and recovery from interrupted transfers. The [benchmark tests](benchmarks/test_protocol.py) also require calculated predictions and model weights.
 
 </details>
 

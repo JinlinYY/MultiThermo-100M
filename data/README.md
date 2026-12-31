@@ -1,8 +1,57 @@
-# State variables and thermodynamic properties
+# MultiThermo-100M thermodynamic dataset
 
-A row represents one liquid state. The three integers `(system_id, composition_id, temperature_id)` uniquely identify it. Molecular structures, mole fractions and all component properties use the same ascending order of molecule IDs.
+MultiThermo-100M contains **107,647,125 liquid states** for 50 pure compounds, 1,225 binary mixtures, 19,600 ternary mixtures, and 230,300 quaternary mixtures. The same molecule IDs and composition ratios link each mixture to its subsystems at five temperatures from 278.15 to 358.15 K. COSMO-RS predicts the component activities, activity coefficients, excess chemical potentials, and molar Gibbs energies.
+
+[Dataset v1.0.0](https://github.com/JinlinYY/MultiThermo-100M/releases/tag/v1.0.0) · [Download by temperature](downloads.md) · [SHA-256 checksums](https://github.com/JinlinYY/MultiThermo-100M/releases/download/v1.0.0/MultiThermo-100M-SHA256SUMS.txt) · [Properties and units](#properties-and-units) · [Examples](../examples/README.md)
+
+## Download and verify
+
+| States | Distribution | ZIP files | Download size | State points |
+| --- | --- | ---: | ---: | ---: |
+| [Pure components and binary mixtures](https://github.com/JinlinYY/MultiThermo-100M/releases/download/v1.0.0/MultiThermo-100M-pure-binary.zip) | All five temperatures | 1 | 38.6 MiB | 239,125 |
+| [Ternary mixtures](downloads.md#ternary-mixtures) | 3 files per temperature | 15 | 2.27 GiB | 10,682,000 |
+| [Quaternary mixtures](downloads.md#quaternary-mixtures) | 32 files per temperature | 160 | 25.71 GiB | 96,726,000 |
+| **Complete dataset** | **All five temperatures** | **176** | **28.02 GiB** | **107,647,125** |
+
+### With Python
+
+Run the commands from the [repository root](../README.md). The [download script](download.py) uses Python 3.9 or later and the standard library. The following command retrieves all pure components and binary mixtures.
+
+```bash
+python data/download.py --order 1 2
+```
+
+To study a single temperature, specify the component counts and temperature in kelvin. The first command lists the relevant URLs and the combined download size. The second downloads the ternary mixtures at 298.15 K.
+
+```bash
+python data/download.py --order 3 --temperature 298.15 --list
+python data/download.py --order 3 --temperature 298.15
+```
+
+For the full dataset, allow at least 30 GiB of free space. Run the first command to download and extract the files. The second checks the installed tables offline.
+
+```bash
+python data/download.py --all
+python data/download.py --verify
+```
+
+The script checks each archive and each Parquet file against the published SHA-256 values. It removes each temporary ZIP after extraction. Run the same command again after an interruption. Verified tables are skipped and partial transfers resume when the server supports byte ranges. A differing local Parquet file stops the download so you can inspect it. To check a subset, add the same `--order` and `--temperature` options to `--verify`.
+
+For a matched comparison across mixture orders, include the lower orders at the same temperature. For example, `python data/download.py --temperature 298.15` retrieves all 21,529,425 states at 298.15 K. When selecting a subset, specify the same temperature and component count in your [queries](../multithermo/README.md).
+
+Use `--output /path/to/data` to store the tables elsewhere. Set `MULTITHERMO_DATA` to the same directory when [reading the tables](../docs/reproducibility.md#read-the-full-data-elsewhere).
+
+### Manual download
+
+1. Choose the [ZIP files for your study](downloads.md) and download the [SHA-256 manifest](https://github.com/JinlinYY/MultiThermo-100M/releases/download/v1.0.0/MultiThermo-100M-SHA256SUMS.txt). Each ZIP opens independently. A complete ternary or quaternary partition requires every part for that temperature and component count.
+2. Compare each archive with its line in the manifest. For example, use `sha256sum MultiThermo-100M-pure-binary.zip` on Linux, `shasum -a 256 MultiThermo-100M-pure-binary.zip` on macOS, or `Get-FileHash MultiThermo-100M-pure-binary.zip -Algorithm SHA256` in PowerShell.
+3. Extract each ZIP **at the repository root**. All paths begin with `data/thermodynamics/`. If you have already downloaded the ZIPs, `python data/download.py --from-dir /path/to/archives --all` checks and extracts them while preserving the archives. For a subset, replace `--all` with the corresponding selection.
+
+The [archive inventory](validation/archives.csv) gives file sizes, state counts, and checksums. The [Parquet inventory](validation/parquet_files.csv) identifies the archive, relative path, size, and checksum of each of the 20,555 tables. The [compound catalogue](metadata/molecules.csv), [composition templates](metadata/compositions.parquet), [COSMO surfaces](cosmo/), and [validation records](#validation-records) accompany the code.
 
 ## Reading the full data
+
+A row represents one liquid state. The three integers `(system_id, composition_id, temperature_id)` uniquely identify it. Molecular structures, mole fractions and all component properties use the same ascending order of molecule IDs.
 
 The [small example](../examples/data/thermodynamics) and the full tables follow the same layout. For example, `thermodynamics/T298.15K/order=2/` contains binary states at 298.15 K. Each of the five temperature directories has four subdirectories named `order=1` through `order=4`, each containing Parquet files. The order is the number of components with positive mole fractions.
 

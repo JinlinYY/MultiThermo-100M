@@ -2,6 +2,8 @@
 
 The smallest independent comparison uses four compounds. The same identifiers connect this example to the molecular catalogue, the complete composition grid and the benchmark assignments.
 
+For calculations that use all 107,647,125 states, [download and verify the complete dataset](../data/README.md#download-and-verify) with `python data/download.py --all` from the repository root. The examples and the supplied numerical tables for Figures 3 and 4 can be used independently of that download.
+
 ## Which data are needed?
 
 | Study result | Starting material | Calculation or reference |
@@ -31,7 +33,7 @@ For the reference calculations, set `OMP_NUM_THREADS`, `OPENBLAS_NUM_THREADS` an
 
 ## Read the full data elsewhere
 
-If the full state tables are already available, point `MULTITHERMO_DATA` to their parent directory. For example, if a calculation produced `results/full/thermodynamics/T298.15K/order=2/`, choose the following setting in the shell where you run the analyses.
+By default, the download places the state tables under `data/thermodynamics/`. If you used `--output` to select another location, point `MULTITHERMO_DATA` to that directory. For example, if a calculation produced `results/full/thermodynamics/T298.15K/order=2/`, choose the following setting in the shell where you run the analyses.
 
 **Bash**
 
@@ -54,7 +56,7 @@ python -m unittest discover -s tests -v
 python -m multithermo.generate --plan
 ```
 
-The [state tests](../tests/test_states.py) use only the supplied files. They check all 2,141 projection templates, every state in the four-compound subset, the 50 surface checksums, activity and Gibbs energy identities, and the flattened water–ethanol table. The plan should count 107,647,125 states, of which 7,276,500 are additional projections.
+The [state tests](../tests/test_states.py) use only the supplied files. They check all 2,141 projection templates, every state in the four-compound subset, the 50 surface checksums, activity and Gibbs energy identities, and the flattened water–ethanol table. The [download tests](../tests/test_download.py) check the published archive and partition inventories offline. The plan should count 107,647,125 states, of which 7,276,500 are additional projections.
 
 With the full data, `python -m analysis.statistics` checks the keys and thermodynamic identities and records maximum deviations in `results/analysis/scan.json`. In each record, `errors` gives the maximum deviations for the composition vector, its sum, $g^E/(RT)$, $\Delta g_{\mathrm{mix}}/(RT)$ and pure-component $\ln\gamma_i$, in that order. The [reference values](../analysis/reference/scan.json) provide a comparison.
 
