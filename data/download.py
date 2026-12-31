@@ -58,7 +58,7 @@ def valid(path, record):
     return path.stat().st_size == int(record["bytes"]) and digest(path) == record["sha256"]
 
 
-def fetch(record, cache):
+def fetch(record, cache, base_url=BASE_URL):
     """Resume interrupted transfers when the server accepts byte ranges."""
     name = record["filename"]
     target = cache / (name + ".partial")
@@ -72,7 +72,7 @@ def fetch(record, cache):
                 return target
             target.unlink()
             offset = 0
-        request = Request(BASE_URL + name, headers={"User-Agent": "MultiThermo-100M/1.0"})
+        request = Request(base_url + name, headers={"User-Agent": "MultiThermo-100M/1.0"})
         if offset:
             request.add_header("Range", f"bytes={offset}-")
         try:

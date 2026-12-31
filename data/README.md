@@ -6,6 +6,16 @@ MultiThermo-100M contains **107,647,125 liquid states** for 50 pure compounds, 1
 
 ## Download and verify
 
+### Machine learning
+
+The [NumPy edition](ml/README.md) includes all 12 thermodynamic targets for the full 107,647,125 states in single precision. All systems are available together. Download the [shared inputs and reader](https://github.com/JinlinYY/MultiThermo-100M/releases/download/ml-v1.0.0/MultiThermo-100M-ML-inputs.zip) and [choose properties](ml/README.md#component-targets), or use the command below for all 12 (10.73 GiB). The [system index](ml/systems.csv.gz) maps 251,175 system IDs to ordered component SMILES. The [example CSV](ml/example.csv) shows their alignment with composition and target values.
+
+```bash
+python -m data.ml.download --all
+```
+
+### Original double-precision Parquet tables
+
 | States | Distribution | ZIP files | Download size | State points |
 | --- | --- | ---: | ---: | ---: |
 | [Pure components and binary mixtures](https://github.com/JinlinYY/MultiThermo-100M/releases/download/v1.0.0/MultiThermo-100M-pure-binary.zip) | All five temperatures | 1 | 38.6 MiB | 239,125 |
@@ -13,7 +23,7 @@ MultiThermo-100M contains **107,647,125 liquid states** for 50 pure compounds, 1
 | [Quaternary mixtures](downloads.md#quaternary-mixtures) | 32 files per temperature | 160 | 25.71 GiB | 96,726,000 |
 | **Complete dataset** | **All five temperatures** | **176** | **28.02 GiB** | **107,647,125** |
 
-### With Python
+#### With Python
 
 Run the commands from the [repository root](../README.md). The [download script](download.py) uses Python 3.9 or later and the standard library. The following command retrieves all pure components and binary mixtures.
 
@@ -41,7 +51,7 @@ For a matched comparison across mixture orders, include the lower orders at the 
 
 Use `--output /path/to/data` to store the tables elsewhere. Set `MULTITHERMO_DATA` to the same directory when [reading the tables](../docs/reproducibility.md#read-the-full-data-elsewhere).
 
-### Manual download
+#### Manual download
 
 1. Choose the [ZIP files for your study](downloads.md) and download the [SHA-256 manifest](https://github.com/JinlinYY/MultiThermo-100M/releases/download/v1.0.0/MultiThermo-100M-SHA256SUMS.txt). Each ZIP opens independently. A complete ternary or quaternary partition requires every part for that temperature and component count.
 2. Compare each archive with its line in the manifest. For example, use `sha256sum MultiThermo-100M-pure-binary.zip` on Linux, `shasum -a 256 MultiThermo-100M-pure-binary.zip` on macOS, or `Get-FileHash MultiThermo-100M-pure-binary.zip -Algorithm SHA256` in PowerShell.

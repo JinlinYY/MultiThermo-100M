@@ -4,7 +4,7 @@
 
 MultiThermo-100M provides COSMO-RS predictions of activity coefficients and Gibbs energies for liquid mixtures. To study the effect of adding a component, researchers can compare a mixture with its subsystems at the same temperature and the same mole ratios of the shared components.
 
-[Methods](methods/README.md) · [Dataset](data/README.md) · [Downloads](#downloads) · [Examples](examples/README.md) · [Benchmarks](benchmarks/README.md) · [Results](#results-at-a-glance) · [Paper figures](#paper-figures) · [Directory map](#directory-map)
+[Methods](methods/README.md) · [Dataset](data/README.md) · [ML data](data/ml/README.md) · [Downloads](#downloads) · [Examples](examples/README.md) · [Benchmarks](benchmarks/README.md) · [Results](#results-at-a-glance) · [Paper figures](#paper-figures) · [Directory map](#directory-map)
 
 ![MultiThermo-100M links quaternary mixtures to their ternary and binary subsystems for thermodynamic validation, model evaluation, and solvent selection.](docs/figures/figure_1.png)
 
@@ -47,11 +47,23 @@ The [thermodynamic properties](data/README.md#properties-and-units) include acti
 
 ## Downloads
 
-The [four-compound example](examples/data/) contains **3,790 states** covering all 15 nonempty combinations of water, methanol, ethanol, and acetone. The [molecular catalogue](data/metadata/molecules.csv), [50 COSMO surfaces](data/cosmo/), [composition templates](data/metadata/compositions.parquet), and [benchmark splits](benchmarks/reference/splits/) cover the full study.
+Both editions cover **107,647,125 states** and **12 thermodynamic properties**. The [molecular catalogue](data/metadata/molecules.csv) gives canonical SMILES for all 50 molecules. The [system index](data/ml/systems.csv.gz) lists the SMILES in the same order as the mole fractions and component properties for all 251,175 systems.
 
-The [full dataset on GitHub Releases](https://github.com/JinlinYY/MultiThermo-100M/releases/tag/v1.0.0) contains **107,647,125 states** in 176 independent ZIP files (28.02 GiB). Choose [pure and binary states](https://github.com/JinlinYY/MultiThermo-100M/releases/download/v1.0.0/MultiThermo-100M-pure-binary.zip) for a first study, or select [ternary and quaternary states by temperature](data/downloads.md).
+The [four-compound CSV](data/ml/example.csv) and [Parquet example](examples/data/) contain **3,790 states** covering all 15 nonempty combinations of water, methanol, ethanol and acetone.
 
-From the repository root, run the following command to download and verify the complete dataset. Python 3.9 or later is sufficient for the download.
+### Machine learning · 10.73 GiB
+
+The [NumPy edition](https://github.com/JinlinYY/MultiThermo-100M/releases/tag/ml-v1.0.0) stores each property independently in single precision. The [ML guide](data/ml/README.md) explains how to choose targets and read batches with SMILES, molecular descriptors, compositions and temperatures. Each mixture order includes all its systems without predefined data partitions.
+
+Run the following command from the repository root for all 12 targets. Use `--targets ln_gamma gE_RT` in place of `--all` for an example with two properties.
+
+```bash
+python -m data.ml.download --all
+```
+
+### Original calculations · 28.02 GiB
+
+The [double-precision Parquet edition](https://github.com/JinlinYY/MultiThermo-100M/releases/tag/v1.0.0) contains 176 independent ZIP files. Choose [pure and binary states](https://github.com/JinlinYY/MultiThermo-100M/releases/download/v1.0.0/MultiThermo-100M-pure-binary.zip) for a first study, or select [ternary and quaternary states by temperature](data/downloads.md). To retrieve all of the original calculations, run the following command from the repository root with Python 3.9 or later.
 
 ```bash
 python data/download.py --all
@@ -109,6 +121,7 @@ Expand a section to browse the first three directory levels. Each folder name op
 
 - [cosmo/](data/cosmo/) — COSMO surfaces for the 50 compounds.
 - [metadata/](data/metadata/) — [Molecules](data/metadata/molecules.csv), [systems](data/metadata/systems.parquet), [temperatures](data/metadata/temperatures.parquet), [compositions](data/metadata/compositions.parquet), and [subsystem projections](data/metadata/projection_templates.parquet).
+- [ml/](data/ml/) — [SMILES and system IDs](data/ml/systems.csv.gz), [target selection](data/ml/README.md), [example CSV](data/ml/example.csv), and [rounding errors](data/ml/precision.csv).
 - [validation/](data/validation/) — [Archive checksums](data/validation/archives.csv), [partition counts](data/validation/partitions.csv), [off-grid calculations](data/validation/off_grid.parquet), and [repeated states](data/validation/replicates.parquet).
 
 </details>
@@ -197,7 +210,7 @@ Expand a section to browse the first three directory levels. Each folder name op
 
 [Browse tests/](tests/) · [Numerical checks](docs/reproducibility.md#check-the-numbers)
 
-The [state tests](tests/test_states.py) use the supplied example and molecular surfaces. The [download tests](tests/test_download.py) check the published file counts, subset selection, and recovery from interrupted transfers. The [benchmark tests](benchmarks/test_protocol.py) also require calculated predictions and model weights.
+The [state tests](tests/test_states.py) use the supplied example and molecular surfaces. The [download tests](tests/test_download.py) check the published file counts, subset selection, and recovery from interrupted transfers. The [ML tests](tests/test_ml.py) check component order, target values and batch coverage. The [benchmark tests](benchmarks/test_protocol.py) also require calculated predictions and model weights.
 
 </details>
 

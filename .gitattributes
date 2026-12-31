@@ -4,6 +4,7 @@
 *.orcacosmo binary
 *.parquet binary
 *.npz binary
+*.csv.gz binary
 *.png binary
 *.csv text eol=lf
 *.json text eol=lf
