@@ -1,0 +1,1869 @@
+[
+  {
+    "molecule_id": 1,
+    "name": "Water",
+    "canonical_smiles": "O",
+    "inchi": "InChI=1S/H2O/h1H2",
+    "inchikey": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+    "cas_number": "7732-18-5",
+    "functional_group": "water",
+    "molecular_formula": "H2O",
+    "molecular_weight": 18.015,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol01.orcacosmo",
+    "cosmo_sha256": "2bd4d7d14b819408680e0ca2fdb51d8ef4f552f215867a06eea16b0b00ab3fdb",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 42.8987281338274,
+    "volume_angstrom3": 25.366152774357197,
+    "segments": 252,
+    "sigma_range_e_per_angstrom2": [
+      -0.017332994760300605,
+      0.018877333654444436
+    ],
+    "atom_radii_raw_by_element": {
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 2,
+    "name": "Methanol",
+    "canonical_smiles": "CO",
+    "inchi": "InChI=1S/CH4O/c1-2/h2H,1H3",
+    "inchikey": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+    "cas_number": "67-56-1",
+    "functional_group": "alcohol",
+    "molecular_formula": "CH4O",
+    "molecular_weight": 32.042,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol02.orcacosmo",
+    "cosmo_sha256": "80cba018cd4a75fb42627fb47881a5f7f8a51aa7dba201652d535847466aa58c",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 67.92923288961308,
+    "volume_angstrom3": 48.07630039676632,
+    "segments": 455,
+    "sigma_range_e_per_angstrom2": [
+      -0.018555417905643454,
+      0.018213374823561255
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 3,
+    "name": "Ethanol",
+    "canonical_smiles": "CCO",
+    "inchi": "InChI=1S/C2H6O/c1-2-3/h3H,2H2,1H3",
+    "inchikey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+    "cas_number": "64-17-5",
+    "functional_group": "alcohol",
+    "molecular_formula": "C2H6O",
+    "molecular_weight": 46.069,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol03.orcacosmo",
+    "cosmo_sha256": "660d1107a1cf62548995d29002e22a0c17fdd041de8bce7dcc058c0792482161",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 89.44192067774915,
+    "volume_angstrom3": 68.28586813889115,
+    "segments": 611,
+    "sigma_range_e_per_angstrom2": [
+      -0.01730022146340139,
+      0.018929589350292403
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 4,
+    "name": "Acetone",
+    "canonical_smiles": "CC(C)=O",
+    "inchi": "InChI=1S/C3H6O/c1-3(2)4/h1-2H3",
+    "inchikey": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+    "cas_number": "67-64-1",
+    "functional_group": "ketone",
+    "molecular_formula": "C3H6O",
+    "molecular_weight": 58.08,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol04.orcacosmo",
+    "cosmo_sha256": "c02c6f8c07c9e3ebf63612ab592b2f494cc551030d9c2bf81bab38669299247e",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 104.31189995267228,
+    "volume_angstrom3": 83.37385158818257,
+    "segments": 721,
+    "sigma_range_e_per_angstrom2": [
+      -0.012309647220188258,
+      0.018560773051138773
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 5,
+    "name": "Acetic acid",
+    "canonical_smiles": "CC(=O)O",
+    "inchi": "InChI=1S/C2H4O2/c1-2(3)4/h1H3,(H,3,4)",
+    "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+    "cas_number": "64-19-7",
+    "functional_group": "acid",
+    "molecular_formula": "C2H4O2",
+    "molecular_weight": 60.05200000000001,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol05.orcacosmo",
+    "cosmo_sha256": "fcb6f5fb756b46b272ce2f09488311b4f4016689e29d6a94fc66c590e81b060e",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 93.73920980194993,
+    "volume_angstrom3": 72.63163459538376,
+    "segments": 607,
+    "sigma_range_e_per_angstrom2": [
+      -0.020416752298143753,
+      0.016812898054300408
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 6,
+    "name": "Benzene",
+    "canonical_smiles": "c1ccccc1",
+    "inchi": "InChI=1S/C6H6/c1-2-4-6-5-3-1/h1-6H",
+    "inchikey": "UHOVQNZJYSORNB-UHFFFAOYSA-N",
+    "cas_number": "71-43-2",
+    "functional_group": "aromatic",
+    "molecular_formula": "C6H6",
+    "molecular_weight": 78.11399999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol06.orcacosmo",
+    "cosmo_sha256": "f718be60f5ac0dbcf1272eac918117bf6318fe02f3bd18d62b525848f4b20f4d",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 122.5754019766732,
+    "volume_angstrom3": 109.39823431735044,
+    "segments": 864,
+    "sigma_range_e_per_angstrom2": [
+      -0.007993690832701449,
+      0.007195116108109982
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 7,
+    "name": "Cyclohexane",
+    "canonical_smiles": "C1CCCCC1",
+    "inchi": "InChI=1S/C6H12/c1-2-4-6-5-3-1/h1-6H2",
+    "inchikey": "XDTMQSROBMDMFD-UHFFFAOYSA-N",
+    "cas_number": "110-82-7",
+    "functional_group": "alkane",
+    "molecular_formula": "C6H12",
+    "molecular_weight": 84.162,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol07.orcacosmo",
+    "cosmo_sha256": "b258079afef0e405568865770df202235999c10015f4b73bca9b0e232756a16a",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 137.59011462363054,
+    "volume_angstrom3": 123.39233802659373,
+    "segments": 1002,
+    "sigma_range_e_per_angstrom2": [
+      -0.004323067308135673,
+      0.005474799885293405
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 8,
+    "name": "1,1,1,2-Tetrachloroethane",
+    "canonical_smiles": "ClCC(Cl)(Cl)Cl",
+    "inchi": "InChI=1S/C2H2Cl4/c3-1-2(4,5)6/h1H2",
+    "inchikey": "QVLAWKAXOMEXPM-UHFFFAOYSA-N",
+    "cas_number": "630-20-6",
+    "functional_group": "halocarbon",
+    "molecular_formula": "C2H2Cl4",
+    "molecular_weight": 167.85,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol08.orcacosmo",
+    "cosmo_sha256": "5763a19cbb7c366b7657281df3f6c3968f2d47d6c29ddfb0284c80ea93dbaa0a",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 156.40018675631828,
+    "volume_angstrom3": 142.28181838434443,
+    "segments": 975,
+    "sigma_range_e_per_angstrom2": [
+      -0.01810769886061667,
+      0.006919167047658526
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "Cl": [
+        2.0500000103938993
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 9,
+    "name": "1-Propanol",
+    "canonical_smiles": "CCCO",
+    "inchi": "InChI=1S/C3H8O/c1-2-3-4/h4H,2-3H2,1H3",
+    "inchikey": "BDERNNFJNOPAEC-UHFFFAOYSA-N",
+    "cas_number": "71-23-8",
+    "functional_group": "alcohol",
+    "molecular_formula": "C3H8O",
+    "molecular_weight": 60.096,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol09.orcacosmo",
+    "cosmo_sha256": "1b63fb97b339b60ad51e6e5307dc16ca380c225e0785f104a9223088c886984f",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 110.22508917261113,
+    "volume_angstrom3": 88.26777652871543,
+    "segments": 761,
+    "sigma_range_e_per_angstrom2": [
+      -0.021588072355582327,
+      0.0189255620047293
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 10,
+    "name": "2-Propanol",
+    "canonical_smiles": "CC(C)O",
+    "inchi": "InChI=1S/C3H8O/c1-3(2)4/h3-4H,1-2H3",
+    "inchikey": "KFZMGEQAYNKOFK-UHFFFAOYSA-N",
+    "cas_number": "67-63-0",
+    "functional_group": "alcohol",
+    "molecular_formula": "C3H8O",
+    "molecular_weight": 60.096000000000004,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol10.orcacosmo",
+    "cosmo_sha256": "9fbdb18883a73338549c31c0edc200e199023c90f1b4229f1329f3952f756d71",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 109.93125689227827,
+    "volume_angstrom3": 88.39999904936847,
+    "segments": 760,
+    "sigma_range_e_per_angstrom2": [
+      -0.017781547469394345,
+      0.019498946102665355
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 11,
+    "name": "1-Butanol",
+    "canonical_smiles": "CCCCO",
+    "inchi": "InChI=1S/C4H10O/c1-2-3-4-5/h5H,2-4H2,1H3",
+    "inchikey": "LRHPLDYGYMQRHN-UHFFFAOYSA-N",
+    "cas_number": "71-36-3",
+    "functional_group": "alcohol",
+    "molecular_formula": "C4H10O",
+    "molecular_weight": 74.12299999999999,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol11.orcacosmo",
+    "cosmo_sha256": "4d25f1c860ab7390ade71767ee70295c338636ca4bfb200aaa877099b68a0e2c",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 131.30690530340397,
+    "volume_angstrom3": 108.40753991060554,
+    "segments": 904,
+    "sigma_range_e_per_angstrom2": [
+      -0.02070092602542291,
+      0.019600967030898565
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 12,
+    "name": "2-Butanol",
+    "canonical_smiles": "CCC(C)O",
+    "inchi": "InChI=1S/C4H10O/c1-3-4(2)5/h4-5H,3H2,1-2H3",
+    "inchikey": "BTANRVKWQNVYAZ-UHFFFAOYSA-N",
+    "cas_number": "78-92-2",
+    "functional_group": "alcohol",
+    "molecular_formula": "C4H10O",
+    "molecular_weight": 74.123,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol12.orcacosmo",
+    "cosmo_sha256": "818841e3077bf43d2de4a93f01de6ef19b615f99c86e7ef294acaf2b5b454406",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 130.1124173719315,
+    "volume_angstrom3": 108.37675141483872,
+    "segments": 894,
+    "sigma_range_e_per_angstrom2": [
+      -0.019431322860115,
+      0.01931227506534471
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 13,
+    "name": "Isobutanol",
+    "canonical_smiles": "CC(C)CO",
+    "inchi": "InChI=1S/C4H10O/c1-4(2)3-5/h4-5H,3H2,1-2H3",
+    "inchikey": "ZXEKIIBDNHEJCQ-UHFFFAOYSA-N",
+    "cas_number": "78-83-1",
+    "functional_group": "alcohol",
+    "molecular_formula": "C4H10O",
+    "molecular_weight": 74.12299999999999,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol13.orcacosmo",
+    "cosmo_sha256": "178926152da2d19a00273c840ee6597d91ae44242e2d8ca402f14f376de23ffd",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 129.26068260700342,
+    "volume_angstrom3": 107.87301942036697,
+    "segments": 877,
+    "sigma_range_e_per_angstrom2": [
+      -0.019043680511702136,
+      0.019954101306006392
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 14,
+    "name": "1-Pentanol",
+    "canonical_smiles": "CCCCCO",
+    "inchi": "InChI=1S/C5H12O/c1-2-3-4-5-6/h6H,2-5H2,1H3",
+    "inchikey": "AMQJEAYHLZJPGS-UHFFFAOYSA-N",
+    "cas_number": "71-41-0",
+    "functional_group": "alcohol",
+    "molecular_formula": "C5H12O",
+    "molecular_weight": 88.14999999999999,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol14.orcacosmo",
+    "cosmo_sha256": "e6db3eea4b351d5c14924f9c8b735ceff6f9706b8c54b8cfe4921491a50c93bd",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 153.2867816034698,
+    "volume_angstrom3": 128.92878499072918,
+    "segments": 1098,
+    "sigma_range_e_per_angstrom2": [
+      -0.017987981513973385,
+      0.018939764720966323
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 15,
+    "name": "1-Hexanol",
+    "canonical_smiles": "CCCCCCO",
+    "inchi": "InChI=1S/C6H14O/c1-2-3-4-5-6-7/h7H,2-6H2,1H3",
+    "inchikey": "ZSIAUFGUXNUGDI-UHFFFAOYSA-N",
+    "cas_number": "111-27-3",
+    "functional_group": "alcohol",
+    "molecular_formula": "C6H14O",
+    "molecular_weight": 102.17699999999999,
+    "hydrogen_bond_donor": 1,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol15.orcacosmo",
+    "cosmo_sha256": "67653f45d96d7b06c2ab2dad9d2b88e9b247f7b7a83917e17e46e5d316b5d83f",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 174.09581757918258,
+    "volume_angstrom3": 149.00292278761057,
+    "segments": 1205,
+    "sigma_range_e_per_angstrom2": [
+      -0.016894030286206233,
+      0.01996711048354146
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 16,
+    "name": "Ethylene glycol",
+    "canonical_smiles": "OCCO",
+    "inchi": "InChI=1S/C2H6O2/c3-1-2-4/h3-4H,1-2H2",
+    "inchikey": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+    "cas_number": "107-21-1",
+    "functional_group": "diol",
+    "molecular_formula": "C2H6O2",
+    "molecular_weight": 62.068000000000005,
+    "hydrogen_bond_donor": 2,
+    "hydrogen_bond_acceptor": 2,
+    "cosmo_file_path": "data/cosmo/mol16.orcacosmo",
+    "cosmo_sha256": "b3f56f91049328b1bcf12dc6e2e8397e62de52178921843d90ddd61c0f7c9891",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 99.63403356923025,
+    "volume_angstrom3": 78.21076104069463,
+    "segments": 670,
+    "sigma_range_e_per_angstrom2": [
+      -0.020069554636847297,
+      0.018902455693273423
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 17,
+    "name": "Glycerol",
+    "canonical_smiles": "OCC(O)CO",
+    "inchi": "InChI=1S/C3H8O3/c4-1-3(6)2-5/h3-6H,1-2H2",
+    "inchikey": "PEDCQBHIVMGVHV-UHFFFAOYSA-N",
+    "cas_number": "56-81-5",
+    "functional_group": "triol",
+    "molecular_formula": "C3H8O3",
+    "molecular_weight": 92.09400000000001,
+    "hydrogen_bond_donor": 3,
+    "hydrogen_bond_acceptor": 3,
+    "cosmo_file_path": "data/cosmo/mol17.orcacosmo",
+    "cosmo_sha256": "f63659c13f180a12720be13b5d85f6f3f39ee4be7feedb427b7bcd7b35a860a2",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 128.79093658535444,
+    "volume_angstrom3": 107.87916980429313,
+    "segments": 847,
+    "sigma_range_e_per_angstrom2": [
+      -0.019263601751239003,
+      0.01830629005239028
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 18,
+    "name": "2-Butanone",
+    "canonical_smiles": "CCC(C)=O",
+    "inchi": "InChI=1S/C4H8O/c1-3-4(2)5/h3H2,1-2H3",
+    "inchikey": "ZWEHNKRNPOVVGH-UHFFFAOYSA-N",
+    "cas_number": "78-93-3",
+    "functional_group": "ketone",
+    "molecular_formula": "C4H8O",
+    "molecular_weight": 72.107,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol18.orcacosmo",
+    "cosmo_sha256": "1fb1495fcc25b57627235fe8be427d2328496f6e7726693107fbda3bbb265c0c",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 125.29474097233296,
+    "volume_angstrom3": 103.73288705733015,
+    "segments": 867,
+    "sigma_range_e_per_angstrom2": [
+      -0.011396254376254085,
+      0.018731482516772282
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 19,
+    "name": "2-Pentanone",
+    "canonical_smiles": "CCCC(C)=O",
+    "inchi": "InChI=1S/C5H10O/c1-3-4-5(2)6/h3-4H2,1-2H3",
+    "inchikey": "XNLICIUVMPYHGG-UHFFFAOYSA-N",
+    "cas_number": "107-87-9",
+    "functional_group": "ketone",
+    "molecular_formula": "C5H10O",
+    "molecular_weight": 86.13399999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol19.orcacosmo",
+    "cosmo_sha256": "583ade6818dffa4e16c2324b363913b353d3e42bd0407b6c5078914c80a33576",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 145.65074225086443,
+    "volume_angstrom3": 123.30875723217613,
+    "segments": 1013,
+    "sigma_range_e_per_angstrom2": [
+      -0.01225095951114112,
+      0.020130606025534754
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 20,
+    "name": "Cyclohexanone",
+    "canonical_smiles": "O=C1CCCCC1",
+    "inchi": "InChI=1S/C6H10O/c7-6-4-2-1-3-5-6/h1-5H2",
+    "inchikey": "JHIVVAPYMSGYDF-UHFFFAOYSA-N",
+    "cas_number": "108-94-1",
+    "functional_group": "ketone",
+    "molecular_formula": "C6H10O",
+    "molecular_weight": 98.14500000000001,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol20.orcacosmo",
+    "cosmo_sha256": "b70e56c772ad5de9d54efd6480cd1ab7da9ca621b130a3c97a5dfc6b6be2c99f",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 142.97252069528489,
+    "volume_angstrom3": 128.29764271572512,
+    "segments": 1017,
+    "sigma_range_e_per_angstrom2": [
+      -0.011301290480768724,
+      0.01933522967818697
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 21,
+    "name": "Methyl acetate",
+    "canonical_smiles": "COC(C)=O",
+    "inchi": "InChI=1S/C3H6O2/c1-3(4)5-2/h1-2H3",
+    "inchikey": "KXKVLQRXCPHEJC-UHFFFAOYSA-N",
+    "cas_number": "79-20-9",
+    "functional_group": "ester",
+    "molecular_formula": "C3H6O2",
+    "molecular_weight": 74.07900000000001,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 2,
+    "cosmo_file_path": "data/cosmo/mol21.orcacosmo",
+    "cosmo_sha256": "24945e9ab89eac1f7c249709b3b47f77c5dca960296db5e45d186f4799f63e2a",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 116.09434754036727,
+    "volume_angstrom3": 94.32448366595693,
+    "segments": 801,
+    "sigma_range_e_per_angstrom2": [
+      -0.008947473342104363,
+      0.018122862124477692
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 22,
+    "name": "Ethyl acetate",
+    "canonical_smiles": "CCOC(C)=O",
+    "inchi": "InChI=1S/C4H8O2/c1-3-6-4(2)5/h3H2,1-2H3",
+    "inchikey": "XEKOWRVHYACXOJ-UHFFFAOYSA-N",
+    "cas_number": "141-78-6",
+    "functional_group": "ester",
+    "molecular_formula": "C4H8O2",
+    "molecular_weight": 88.10600000000001,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 2,
+    "cosmo_file_path": "data/cosmo/mol22.orcacosmo",
+    "cosmo_sha256": "f195e902d940636f345a9d637a29732387349222baef9bfb846a9e0448b18c1a",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 136.87730512054785,
+    "volume_angstrom3": 114.14275844648252,
+    "segments": 935,
+    "sigma_range_e_per_angstrom2": [
+      -0.012021726661532122,
+      0.018109253045092866
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 23,
+    "name": "Propyl acetate",
+    "canonical_smiles": "CCCOC(C)=O",
+    "inchi": "InChI=1S/C5H10O2/c1-3-4-7-5(2)6/h3-4H2,1-2H3",
+    "inchikey": "YKYONYBAUNKHLG-UHFFFAOYSA-N",
+    "cas_number": "109-60-4",
+    "functional_group": "ester",
+    "molecular_formula": "C5H10O2",
+    "molecular_weight": 102.13300000000001,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 2,
+    "cosmo_file_path": "data/cosmo/mol23.orcacosmo",
+    "cosmo_sha256": "5d1df271376901a21d14d8b022faab418b79a2bbf9250822668608cb6d134574",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 157.85557752110034,
+    "volume_angstrom3": 134.21841994124955,
+    "segments": 1107,
+    "sigma_range_e_per_angstrom2": [
+      -0.009410896159660762,
+      0.018148608226880414
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 24,
+    "name": "Butyl acetate",
+    "canonical_smiles": "CCCCOC(C)=O",
+    "inchi": "InChI=1S/C6H12O2/c1-3-4-5-8-6(2)7/h3-5H2,1-2H3",
+    "inchikey": "DKPFZGUDAPQIHT-UHFFFAOYSA-N",
+    "cas_number": "123-86-4",
+    "functional_group": "ester",
+    "molecular_formula": "C6H12O2",
+    "molecular_weight": 116.16000000000001,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 2,
+    "cosmo_file_path": "data/cosmo/mol24.orcacosmo",
+    "cosmo_sha256": "356b2c7ab7ea287d8e0baf855a95b57ea861a16b26dbaca9fbe2334a368f341c",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 180.47966591816825,
+    "volume_angstrom3": 155.18015940271496,
+    "segments": 1268,
+    "sigma_range_e_per_angstrom2": [
+      -0.008165453779108262,
+      0.017874694341885624
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 25,
+    "name": "Ethyl propionate",
+    "canonical_smiles": "CCOC(=O)CC",
+    "inchi": "InChI=1S/C5H10O2/c1-3-5(6)7-4-2/h3-4H2,1-2H3",
+    "inchikey": "FKRCODPIKNYEAC-UHFFFAOYSA-N",
+    "cas_number": "105-37-3",
+    "functional_group": "ester",
+    "molecular_formula": "C5H10O2",
+    "molecular_weight": 102.133,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 2,
+    "cosmo_file_path": "data/cosmo/mol25.orcacosmo",
+    "cosmo_sha256": "6f7b270c5367ce04c1e742027efb4fd100660b3fd5e80d6e181b7682445a61d8",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 157.8169620521228,
+    "volume_angstrom3": 134.49668346518772,
+    "segments": 1087,
+    "sigma_range_e_per_angstrom2": [
+      -0.008090123927696195,
+      0.019323561016559642
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 26,
+    "name": "Diethyl ether",
+    "canonical_smiles": "CCOCC",
+    "inchi": "InChI=1S/C4H10O/c1-3-5-4-2/h3-4H2,1-2H3",
+    "inchikey": "RTZKZFJDLAIYFH-UHFFFAOYSA-N",
+    "cas_number": "60-29-7",
+    "functional_group": "ether",
+    "molecular_formula": "C4H10O",
+    "molecular_weight": 74.123,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol26.orcacosmo",
+    "cosmo_sha256": "0135af21b700f7246ee54ba47faf72d5f7b65c0ad57f26c72dc16810b94a2159",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 132.59033018183405,
+    "volume_angstrom3": 109.58026761876745,
+    "segments": 958,
+    "sigma_range_e_per_angstrom2": [
+      -0.009532713091554845,
+      0.018804509565428222
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 27,
+    "name": "Tetrahydrofuran",
+    "canonical_smiles": "C1CCOC1",
+    "inchi": "InChI=1S/C4H8O/c1-2-4-5-3-1/h1-4H2",
+    "inchikey": "WYURNTSHIVDZCO-UHFFFAOYSA-N",
+    "cas_number": "109-99-9",
+    "functional_group": "ether",
+    "molecular_formula": "C4H8O",
+    "molecular_weight": 72.107,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol27.orcacosmo",
+    "cosmo_sha256": "0db35ac5174d9b0733425abf91c21fda756ad6c4cd34349b7339f8255ca3dac5",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 113.51270956386531,
+    "volume_angstrom3": 96.73664096633877,
+    "segments": 800,
+    "sigma_range_e_per_angstrom2": [
+      -0.006755527994258604,
+      0.018246558428102515
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 28,
+    "name": "1,4-Dioxane",
+    "canonical_smiles": "C1COCCO1",
+    "inchi": "InChI=1S/C4H8O2/c1-2-6-4-3-5-1/h1-4H2",
+    "inchikey": "RYHBNJHYFVUHQT-UHFFFAOYSA-N",
+    "cas_number": "123-91-1",
+    "functional_group": "ether",
+    "molecular_formula": "C4H8O2",
+    "molecular_weight": 88.106,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 2,
+    "cosmo_file_path": "data/cosmo/mol28.orcacosmo",
+    "cosmo_sha256": "1cac0733ed34170e8a8e27db994ebb4dd3d1d924d92d2d619054cd72330adf3f",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 122.17899073044006,
+    "volume_angstrom3": 106.25359901140568,
+    "segments": 876,
+    "sigma_range_e_per_angstrom2": [
+      -0.00942004797798129,
+      0.018323517109256525
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 29,
+    "name": "MTBE",
+    "canonical_smiles": "COC(C)(C)C",
+    "inchi": "InChI=1S/C5H12O/c1-5(2,3)6-4/h1-4H3",
+    "inchikey": "BZLVMXJERCGZMT-UHFFFAOYSA-N",
+    "cas_number": "1634-04-4",
+    "functional_group": "ether",
+    "molecular_formula": "C5H12O",
+    "molecular_weight": 88.14999999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol29.orcacosmo",
+    "cosmo_sha256": "93f5e64caecf2daf9277f32b3011fd1d041ff3a577f5f12c9aa14af6885fb977",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 147.31549683805179,
+    "volume_angstrom3": 128.80671681157497,
+    "segments": 1010,
+    "sigma_range_e_per_angstrom2": [
+      -0.015046036247540659,
+      0.019367828081291075
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 30,
+    "name": "Diglyme",
+    "canonical_smiles": "COCCOCCOC",
+    "inchi": "InChI=1S/C6H14O3/c1-7-3-5-9-6-4-8-2/h3-6H2,1-2H3",
+    "inchikey": "SBZXBUIDTXKZTM-UHFFFAOYSA-N",
+    "cas_number": "111-96-6",
+    "functional_group": "ether",
+    "molecular_formula": "C6H14O3",
+    "molecular_weight": 134.175,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 3,
+    "cosmo_file_path": "data/cosmo/mol30.orcacosmo",
+    "cosmo_sha256": "2f5b8f96d3f028046183063b877c8514df23260e4edfe4d8b2fb0c00f731ca40",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 199.59867451177092,
+    "volume_angstrom3": 173.157584401989,
+    "segments": 1365,
+    "sigma_range_e_per_angstrom2": [
+      -0.018545870253060828,
+      0.01885354441978083
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 31,
+    "name": "Pentane",
+    "canonical_smiles": "CCCCC",
+    "inchi": "InChI=1S/C5H12/c1-3-5-4-2/h3-5H2,1-2H3",
+    "inchikey": "OFBQJSOFQDEBGM-UHFFFAOYSA-N",
+    "cas_number": "109-66-0",
+    "functional_group": "alkane",
+    "molecular_formula": "C5H12",
+    "molecular_weight": 72.151,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol31.orcacosmo",
+    "cosmo_sha256": "e96c7e12eaab81391a1bce394296eabfb83e1b0a3803fb5ff93bf25313ad4a27",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 141.46351377332383,
+    "volume_angstrom3": 118.64831294074456,
+    "segments": 976,
+    "sigma_range_e_per_angstrom2": [
+      -0.004804587630155486,
+      0.005681953682793923
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 32,
+    "name": "Hexane",
+    "canonical_smiles": "CCCCCC",
+    "inchi": "InChI=1S/C6H14/c1-3-5-6-4-2/h3-6H2,1-2H3",
+    "inchikey": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+    "cas_number": "110-54-3",
+    "functional_group": "alkane",
+    "molecular_formula": "C6H14",
+    "molecular_weight": 86.178,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol32.orcacosmo",
+    "cosmo_sha256": "be6105b5a8e271e67f572438f38be0e323e011bc544db2c56336a1c4f0a99c91",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 163.08713136400254,
+    "volume_angstrom3": 138.95574196695244,
+    "segments": 1148,
+    "sigma_range_e_per_angstrom2": [
+      -0.004654574910905828,
+      0.00569735489306367
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 33,
+    "name": "Heptane",
+    "canonical_smiles": "CCCCCCC",
+    "inchi": "InChI=1S/C7H16/c1-3-5-7-6-4-2/h3-7H2,1-2H3",
+    "inchikey": "IMNFDUFMRHMDMM-UHFFFAOYSA-N",
+    "cas_number": "142-82-5",
+    "functional_group": "alkane",
+    "molecular_formula": "C7H16",
+    "molecular_weight": 100.205,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol33.orcacosmo",
+    "cosmo_sha256": "22ad665ba9315d41262572707e0f48eda0c095121e8ec71ed2fc374c0a9fcb52",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 184.78498311225798,
+    "volume_angstrom3": 159.62411418265154,
+    "segments": 1315,
+    "sigma_range_e_per_angstrom2": [
+      -0.004690178347228541,
+      0.005683767545773789
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 34,
+    "name": "Octane",
+    "canonical_smiles": "CCCCCCCC",
+    "inchi": "InChI=1S/C8H18/c1-3-5-7-8-6-4-2/h3-8H2,1-2H3",
+    "inchikey": "TVMXDCGIABBOFY-UHFFFAOYSA-N",
+    "cas_number": "111-65-9",
+    "functional_group": "alkane",
+    "molecular_formula": "C8H18",
+    "molecular_weight": 114.232,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol34.orcacosmo",
+    "cosmo_sha256": "f7a284cd00749abac2f30ec21faf31b1fc14ba1a990863430ddcfb10b23df821",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 205.29172586070098,
+    "volume_angstrom3": 179.17136059022977,
+    "segments": 1447,
+    "sigma_range_e_per_angstrom2": [
+      -0.0048630425798275225,
+      0.005736242508193039
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 35,
+    "name": "Isooctane",
+    "canonical_smiles": "CC(C)CC(C)(C)C",
+    "inchi": "InChI=1S/C8H18/c1-7(2)6-8(3,4)5/h7H,6H2,1-5H3",
+    "inchikey": "NHTMVDHEPJAVLT-UHFFFAOYSA-N",
+    "cas_number": "540-84-1",
+    "functional_group": "alkane",
+    "molecular_formula": "C8H18",
+    "molecular_weight": 114.23199999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol35.orcacosmo",
+    "cosmo_sha256": "1fa6f7c0b1a632308485b297e6470bb0e2d18b123630e59876618ee5c0cbbbf6",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 192.45684121507858,
+    "volume_angstrom3": 176.61040894794024,
+    "segments": 1382,
+    "sigma_range_e_per_angstrom2": [
+      -0.00970082677722067,
+      0.006131444330132689
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 36,
+    "name": "Methylcyclohexane",
+    "canonical_smiles": "CC1CCCCC1",
+    "inchi": "InChI=1S/C7H14/c1-7-5-3-2-4-6-7/h7H,2-6H2,1H3",
+    "inchikey": "UAEPNZWRGJTJPN-UHFFFAOYSA-N",
+    "cas_number": "108-87-2",
+    "functional_group": "alkane",
+    "molecular_formula": "C7H14",
+    "molecular_weight": 98.18900000000001,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol36.orcacosmo",
+    "cosmo_sha256": "ab843ba7ed7d0e0bf45ccddc50bf5f81a94b4dad60524079aea336790c3f317c",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 157.53279693681867,
+    "volume_angstrom3": 143.11550859428345,
+    "segments": 1154,
+    "sigma_range_e_per_angstrom2": [
+      -0.004575973003269335,
+      0.0056968293881764324
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 37,
+    "name": "Toluene",
+    "canonical_smiles": "Cc1ccccc1",
+    "inchi": "InChI=1S/C7H8/c1-7-5-3-2-4-6-7/h2-6H,1H3",
+    "inchikey": "YXFVVABEGXRONW-UHFFFAOYSA-N",
+    "cas_number": "108-88-3",
+    "functional_group": "aromatic",
+    "molecular_formula": "C7H8",
+    "molecular_weight": 92.14099999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol37.orcacosmo",
+    "cosmo_sha256": "a054cd4a3284ab0c03dd5dd0b3f7069c05572e1873cd9e62c939c224382635bb",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 141.80566698016304,
+    "volume_angstrom3": 128.4646414172581,
+    "segments": 1047,
+    "sigma_range_e_per_angstrom2": [
+      -0.009249505838485972,
+      0.008391293020890452
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 38,
+    "name": "Ethylbenzene",
+    "canonical_smiles": "CCc1ccccc1",
+    "inchi": "InChI=1S/C8H10/c1-2-8-6-4-3-5-7-8/h3-7H,2H2,1H3",
+    "inchikey": "YNQLUTRBYVCPMQ-UHFFFAOYSA-N",
+    "cas_number": "100-41-4",
+    "functional_group": "aromatic",
+    "molecular_formula": "C8H10",
+    "molecular_weight": 106.16799999999996,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol38.orcacosmo",
+    "cosmo_sha256": "02b5959f4dcdf5af4d40407be4bd8247ddc01f191cc5562d9431702d2e623eea",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 163.25203288713786,
+    "volume_angstrom3": 148.99313851105177,
+    "segments": 1205,
+    "sigma_range_e_per_angstrom2": [
+      -0.008566471547255048,
+      0.00838037285828528
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 39,
+    "name": "o-Xylene",
+    "canonical_smiles": "Cc1ccccc1C",
+    "inchi": "InChI=1S/C8H10/c1-7-5-3-4-6-8(7)2/h3-6H,1-2H3",
+    "inchikey": "CTQNGGLPUBDAKN-UHFFFAOYSA-N",
+    "cas_number": "95-47-6",
+    "functional_group": "aromatic",
+    "molecular_formula": "C8H10",
+    "molecular_weight": 106.16799999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol39.orcacosmo",
+    "cosmo_sha256": "e8c2a86e287e9e01b4f993944761a65bd77cb6a2bfb841dfaf325a963da9cdfe",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 161.48596488402492,
+    "volume_angstrom3": 148.7489922483736,
+    "segments": 1166,
+    "sigma_range_e_per_angstrom2": [
+      -0.011317198032432075,
+      0.00845854717942229
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 40,
+    "name": "m-Xylene",
+    "canonical_smiles": "Cc1cccc(C)c1",
+    "inchi": "InChI=1S/C8H10/c1-7-4-3-5-8(2)6-7/h3-6H,1-2H3",
+    "inchikey": "IVSZLXZYQVIEFR-UHFFFAOYSA-N",
+    "cas_number": "108-38-3",
+    "functional_group": "aromatic",
+    "molecular_formula": "C8H10",
+    "molecular_weight": 106.16799999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol40.orcacosmo",
+    "cosmo_sha256": "f32818bb6261653c94c9a5d46bd6a7cdc1cd893aa2c45b69bc8d73a719d8dd1d",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 163.21028557750623,
+    "volume_angstrom3": 148.88394979320435,
+    "segments": 1190,
+    "sigma_range_e_per_angstrom2": [
+      -0.008712987744560762,
+      0.008790714311212405
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 41,
+    "name": "p-Xylene",
+    "canonical_smiles": "Cc1ccc(C)cc1",
+    "inchi": "InChI=1S/C8H10/c1-7-3-5-8(2)6-4-7/h3-6H,1-2H3",
+    "inchikey": "URLKBWYHVLBVBO-UHFFFAOYSA-N",
+    "cas_number": "106-42-3",
+    "functional_group": "aromatic",
+    "molecular_formula": "C8H10",
+    "molecular_weight": 106.16799999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol41.orcacosmo",
+    "cosmo_sha256": "67c6622f380fde6551b789cb16b3393ac14828875ffeef1343bff8f43e2c62ef",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 163.60490379888205,
+    "volume_angstrom3": 149.20298461978714,
+    "segments": 1193,
+    "sigma_range_e_per_angstrom2": [
+      -0.011114371525198114,
+      0.009103920568435698
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 42,
+    "name": "Acetonitrile",
+    "canonical_smiles": "CC#N",
+    "inchi": "InChI=1S/C2H3N/c1-2-3/h1H3",
+    "inchikey": "WEVYAHXRMPXWCK-UHFFFAOYSA-N",
+    "cas_number": "75-05-8",
+    "functional_group": "nitrile",
+    "molecular_formula": "C2H3N",
+    "molecular_weight": 41.053,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol42.orcacosmo",
+    "cosmo_sha256": "03ccaef9c9f3b038e85e0f87043567cc34a0d289841394e72ed5b4b3fb1a1806",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 82.58278426566348,
+    "volume_angstrom3": 63.28585683902892,
+    "segments": 539,
+    "sigma_range_e_per_angstrom2": [
+      -0.012716929208596859,
+      0.016103036436796864
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "N": [
+        1.8300000090203214
+      ]
+    }
+  },
+  {
+    "molecule_id": 43,
+    "name": "Propionitrile",
+    "canonical_smiles": "CCC#N",
+    "inchi": "InChI=1S/C3H5N/c1-2-3-4/h2H2,1H3",
+    "inchikey": "FVSKHRXBFJPNKK-UHFFFAOYSA-N",
+    "cas_number": "107-12-0",
+    "functional_group": "nitrile",
+    "molecular_formula": "C3H5N",
+    "molecular_weight": 55.07999999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol43.orcacosmo",
+    "cosmo_sha256": "477badc9e6735c3f930864cf9dbb7f79b9db9c23d0a981d27918926df6d547e0",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 104.64241661802419,
+    "volume_angstrom3": 83.98132821321875,
+    "segments": 693,
+    "sigma_range_e_per_angstrom2": [
+      -0.01124058915848976,
+      0.015218731841756861
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "N": [
+        1.8300000090203214
+      ]
+    }
+  },
+  {
+    "molecule_id": 44,
+    "name": "Dichloromethane",
+    "canonical_smiles": "ClCCl",
+    "inchi": "InChI=1S/CH2Cl2/c2-1-3/h1H2",
+    "inchikey": "YMWUJEATGCHHMB-UHFFFAOYSA-N",
+    "cas_number": "75-09-2",
+    "functional_group": "halocarbon",
+    "molecular_formula": "CH2Cl2",
+    "molecular_weight": 84.93299999999999,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol44.orcacosmo",
+    "cosmo_sha256": "23bc84a943b3dd4f02543794d175c4bb5a27aa400c1a945dfbff8e62122db597",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 99.95253574616144,
+    "volume_angstrom3": 81.0313174782963,
+    "segments": 624,
+    "sigma_range_e_per_angstrom2": [
+      -0.01176476777143758,
+      0.006397344843686167
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "Cl": [
+        2.0500000103938993
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 45,
+    "name": "Chloroform",
+    "canonical_smiles": "ClC(Cl)Cl",
+    "inchi": "InChI=1S/CHCl3/c2-1(3)4/h1H",
+    "inchikey": "HEDRZPFGACZZDS-UHFFFAOYSA-N",
+    "cas_number": "67-66-3",
+    "functional_group": "halocarbon",
+    "molecular_formula": "CHCl3",
+    "molecular_weight": 119.37800000000001,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol45.orcacosmo",
+    "cosmo_sha256": "6fae6f472f9c2c7f52b2ff8a2c9e90a248d60e14186189a178ef487d3c07cff5",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 120.09456369733523,
+    "volume_angstrom3": 102.10270944122908,
+    "segments": 727,
+    "sigma_range_e_per_angstrom2": [
+      -0.014784214295311224,
+      0.005124314738960175
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "Cl": [
+        2.0500000103938993
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 46,
+    "name": "1,2-Dichloroethane",
+    "canonical_smiles": "ClCCCl",
+    "inchi": "InChI=1S/C2H4Cl2/c3-1-2-4/h1-2H2",
+    "inchikey": "WSLDOOZREJYCGB-UHFFFAOYSA-N",
+    "cas_number": "107-06-2",
+    "functional_group": "halocarbon",
+    "molecular_formula": "C2H4Cl2",
+    "molecular_weight": 98.96000000000001,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol46.orcacosmo",
+    "cosmo_sha256": "8107be3689bfec113b9b961a51efc59140cb481f404f978b759dec8736f182a5",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 121.17992508084431,
+    "volume_angstrom3": 101.39597161187642,
+    "segments": 774,
+    "sigma_range_e_per_angstrom2": [
+      -0.010666054871813734,
+      0.00750117523744318
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "Cl": [
+        2.0500000103938993
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 47,
+    "name": "Chlorobenzene",
+    "canonical_smiles": "Clc1ccccc1",
+    "inchi": "InChI=1S/C6H5Cl/c7-6-4-2-1-3-5-6/h1-5H",
+    "inchikey": "MVPPADPHJFYWMZ-UHFFFAOYSA-N",
+    "cas_number": "108-90-7",
+    "functional_group": "halocarbon",
+    "molecular_formula": "C6H5Cl",
+    "molecular_weight": 112.55899999999997,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 0,
+    "cosmo_file_path": "data/cosmo/mol47.orcacosmo",
+    "cosmo_sha256": "e1fbf855814f94362581b689ae45a1457933dbeb74e8908617b21679cd93ed5f",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 142.52428520641698,
+    "volume_angstrom3": 129.92252593421858,
+    "segments": 987,
+    "sigma_range_e_per_angstrom2": [
+      -0.01116552397834427,
+      0.006449039729160351
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "Cl": [
+        2.0500000103938993
+      ],
+      "H": [
+        1.300000006384745
+      ]
+    }
+  },
+  {
+    "molecule_id": 48,
+    "name": "DMF",
+    "canonical_smiles": "CN(C)C=O",
+    "inchi": "InChI=1S/C3H7NO/c1-4(2)3-5/h3H,1-2H3",
+    "inchikey": "ZMXDDKWLCZADIW-UHFFFAOYSA-N",
+    "cas_number": "68-12-2",
+    "functional_group": "amide",
+    "molecular_formula": "C3H7NO",
+    "molecular_weight": 73.095,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol48.orcacosmo",
+    "cosmo_sha256": "3ce8e47cef7e50a32579bd5edeb5d4ad3d92ffa3427d54244ecd8c8ae5f24468",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 118.95837057655685,
+    "volume_angstrom3": 98.4158072680624,
+    "segments": 813,
+    "sigma_range_e_per_angstrom2": [
+      -0.018115194945432702,
+      0.019344882626008145
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "N": [
+        1.8300000090203214
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  },
+  {
+    "molecule_id": 49,
+    "name": "DMSO",
+    "canonical_smiles": "CS(C)=O",
+    "inchi": "InChI=1S/C2H6OS/c1-4(2)3/h1-2H3",
+    "inchikey": "IAZDPXIOMUYVGZ-UHFFFAOYSA-N",
+    "cas_number": "67-68-5",
+    "functional_group": "sulfoxide",
+    "molecular_formula": "C2H6OS",
+    "molecular_weight": 78.13600000000001,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol49.orcacosmo",
+    "cosmo_sha256": "f394c717880497d4d617cd227ec9f16e41d04dbe6fd5b1e4dff7122925bd90b5",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 114.1109648787862,
+    "volume_angstrom3": 94.32307260164048,
+    "segments": 746,
+    "sigma_range_e_per_angstrom2": [
+      -0.018366977151037384,
+      0.019409858892700763
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "O": [
+        1.7200000083335323
+      ],
+      "S": [
+        2.1600000105515114
+      ]
+    }
+  },
+  {
+    "molecule_id": 50,
+    "name": "NMP",
+    "canonical_smiles": "CN1CCCC1=O",
+    "inchi": "InChI=1S/C5H9NO/c1-6-4-2-3-5(6)7/h2-4H2,1H3",
+    "inchikey": "SECXISVLQFMRJM-UHFFFAOYSA-N",
+    "cas_number": "872-50-4",
+    "functional_group": "amide",
+    "molecular_formula": "C5H9NO",
+    "molecular_weight": 99.133,
+    "hydrogen_bond_donor": 0,
+    "hydrogen_bond_acceptor": 1,
+    "cosmo_file_path": "data/cosmo/mol50.orcacosmo",
+    "cosmo_sha256": "cfb557ad169cb250998384896cfe222fc6835b5e58d5a868f2b894bcf237d962",
+    "conformer_count": 1,
+    "data_source": "ORCA 6.1.1",
+    "calculation_method": "DFT_CPCM_BP86_def2-TZVP+def2-TZVPD_SP",
+    "status": "available",
+    "screening_charge_mode": "corrected",
+    "surface_area_angstrom2": 142.82648803852015,
+    "volume_angstrom3": 125.67393496992896,
+    "segments": 992,
+    "sigma_range_e_per_angstrom2": [
+      -0.010919814327851428,
+      0.020504119649760143
+    ],
+    "atom_radii_raw_by_element": {
+      "C": [
+        2.0000000099855084
+      ],
+      "H": [
+        1.300000006384745
+      ],
+      "N": [
+        1.8300000090203214
+      ],
+      "O": [
+        1.7200000083335323
+      ]
+    }
+  }
+]

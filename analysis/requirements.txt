@@ -1,0 +1,6 @@
+-r ../methods/requirements.txt
+pandas==3.1.2
+matplotlib==3.11.2
+thermo==0.6.0
+chemicals==1.5.1
+fluids==1.3.0

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+type: dataset
+title: "MultiThermo-100M: An Open, Large-Scale, Subsystem-Matched Thermodynamic Data Set for Binary, Ternary, and Quaternary Molecular Mixtures"
+message: "Please cite the accompanying MultiThermo-100M study and the sources of any experimental data used."
+authors:
+  - family-names: Ye
+    given-names: Jinlin
+  - family-names: Yuan
+    given-names: Hang
+  - family-names: Guan
+    given-names: Hao
+  - family-names: Sun
+    given-names: Minghao
+  - family-names: Yang
+    given-names: Xin
+  - family-names: Li
+    given-names: Kai
+  - family-names: Wang
+    given-names: Yu
+  - family-names: Jiang
+    given-names: Lang
+  - family-names: Kang
+    given-names: Xinchen
+  - family-names: Zhang
+    given-names: Wei
+keywords:
+  - COSMO-RS
+  - activity coefficients
+  - multicomponent mixtures
+  - excess Gibbs energy
+  - thermodynamics

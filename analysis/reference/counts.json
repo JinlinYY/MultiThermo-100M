@@ -1,0 +1,19 @@
+{
+  "mixture_base": 100370375,
+  "added": 7276500,
+  "growth": 0.07249649112101056,
+  "total": 107647125,
+  "max_errors": [
+    0.0,
+    2.220446049250313e-16,
+    4.440892098500626e-16,
+    4.440892098500626e-16,
+    0.0
+  ],
+  "quaternary_ternary_matches_before": {
+    "0": 60,
+    "1": 24
+  },
+  "quaternary_all14_after": 84,
+  "checked_metadata_links": 2141
+}

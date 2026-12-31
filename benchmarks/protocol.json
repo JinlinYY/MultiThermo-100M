@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "fields": {"sid":"system_id","cid":"composition_id","tid":"temperature_id","T":"temperature","x":"mole_fractions","ell":"ln_gamma","f":"gE_RT","base":"is_base"},
+  "primary": ["B1 linear minus exact |error f| by parent", "B2 B minus BT MAE ell on Q (full and matched)", "B3a scratch minus each initialization on Q, validation thresholds 10%,50%"],
+  "system_seed": 2026, "validation_seed": 2027, "systems_seed": 2028, "curves_seed": 2029, "fold_seed": 2030,
+  "sampling_seeds": [101,102,103], "seeds": [17,29,43], "bootstrap": 2000,
+  "nonideality_edges": [0.5,2.0], "alpha": 0.30, "rk_orders": [0,1,2,3],
+  "percent": [1,10,100,5,25,50], "scale": [10000,100000,1000000,5000000,10000000,50000000],
+  "batch": 2048, "lr": 0.001, "epochs": 50, "patience": 6, "matched_epochs": 30,
+  "weight_decay": 0.00001, "clip": 5, "width": 128, "fixed_steps": 5000,
+  "xgb": {"n_estimators":1500,"early_stopping_rounds":50,"max_depth":8,"learning_rate":0.05,"subsample":0.8,"colsample_bytree":0.8,"tree_method":"hist","objective":"reg:squarederror","eval_metric":"mae"}
+}

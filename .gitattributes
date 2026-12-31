@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.orcacosmo binary
+*.parquet binary
+*.npz binary
+*.png binary
+*.csv text eol=lf
+*.json text eol=lf

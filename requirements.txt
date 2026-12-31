@@ -1,0 +1,2 @@
+# Reading Parquet tables, matching compositions and exporting CSV files
+pyarrow>=14,!=19.0.0

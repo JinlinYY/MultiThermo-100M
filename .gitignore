@@ -1,0 +1,36 @@
+# Full thermodynamic partitions and local calculations
+/data/thermodynamics/
+/results/
+*.partial
+*.tmp
+*.log
+*.lock
+*.pt
+*.ckpt
+*.npy
+*.npz
+!/applications/distillation/inputs/design_states.npz
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Local configuration
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1226 @@
+tanimoto,compound1,compound2
+1.0,Heptane,Octane
+0.9230769,1-Pentanol,1-Hexanol
+0.875,Hexane,Octane
+0.875,Hexane,Heptane
+0.7692308,1-Butanol,1-Pentanol
+0.75,Pentane,Hexane
+0.7142857,1-Butanol,1-Hexanol
+0.7,Propyl acetate,Butyl acetate
+0.6666667,Pentane,Octane
+0.6666667,Pentane,Heptane
+0.625,Acetone,Acetic acid
+0.6153846,1-Hexanol,Octane
+0.6153846,1-Hexanol,Heptane
+0.5833333,Toluene,p-Xylene
+0.5833333,1-Propanol,1-Butanol
+0.5833333,1-Pentanol,Hexane
+0.5789474,Ethyl acetate,Propyl acetate
+0.5555556,Tetrahydrofuran,"1,4-Dioxane"
+0.5555556,Ethanol,1-Propanol
+0.5384615,1-Propanol,1-Pentanol
+0.5384615,1-Pentanol,Octane
+0.5384615,1-Pentanol,Heptane
+0.5384615,1-Hexanol,Hexane
+0.5333333,Toluene,m-Xylene
+0.5333333,2-Butanone,2-Pentanone
+0.5263158,Ethyl acetate,Ethyl propionate
+0.5238095,Ethyl acetate,Butyl acetate
+0.5,Toluene,o-Xylene
+0.5,Dichloromethane,"1,2-Dichloroethane"
+0.5,1-Propanol,1-Hexanol
+0.5,1-Butanol,Pentane
+0.5,1-Butanol,Hexane
+0.4615385,1-Pentanol,Pentane
+0.4615385,1-Butanol,Octane
+0.4615385,1-Butanol,Heptane
+0.4545455,Acetone,Methyl acetate
+0.4545455,Acetone,2-Butanone
+0.4545455,2-Propanol,2-Butanol
+0.4444444,1-Propanol,Ethylene glycol
+0.4285714,m-Xylene,p-Xylene
+0.4285714,1-Hexanol,Pentane
+0.4166667,Ethanol,1-Butanol
+0.4166667,Acetic acid,Methyl acetate
+0.4166667,Acetic acid,2-Butanone
+0.4117647,Methyl acetate,Ethyl acetate
+0.4117647,2-Butanone,Ethyl acetate
+0.3888889,Toluene,Ethylbenzene
+0.3888889,2-Butanone,Ethyl propionate
+0.3846154,o-Xylene,p-Xylene
+0.3846154,Isobutanol,Glycerol
+0.3846154,Ethanol,1-Pentanol
+0.3809524,2-Pentanone,Propyl acetate
+0.375,o-Xylene,m-Xylene
+0.375,Toluene,Chlorobenzene
+0.375,Ethanol,Ethylene glycol
+0.3684211,Methyl acetate,Propyl acetate
+0.3684211,2-Butanone,Propyl acetate
+0.3636364,Ethanol,Isobutanol
+0.3636364,Acetonitrile,Propionitrile
+0.3636364,2-Propanol,Isobutanol
+0.3636364,1-Propanol,Pentane
+0.3636364,1-Propanol,Hexane
+0.3571429,Ethanol,1-Hexanol
+0.3571429,Acetone,2-Pentanone
+0.3571429,2-Butanol,Isobutanol
+0.35,2-Pentanone,Ethyl acetate
+0.3478261,Propyl acetate,Ethyl propionate
+0.3478261,2-Pentanone,Butyl acetate
+0.3333333,Methyl acetate,Butyl acetate
+0.3333333,Ethylbenzene,o-Xylene
+0.3333333,Ethanol,2-Butanone
+0.3333333,Ethanol,2-Butanol
+0.3333333,Acetone,Ethyl acetate
+0.3333333,Acetic acid,2-Pentanone
+0.3333333,2-Butanone,Methyl acetate
+0.3333333,2-Butanone,Butyl acetate
+0.3333333,1-Propanol,Octane
+0.3333333,1-Propanol,Heptane
+0.3333333,1-Butanol,Ethylene glycol
+0.3333333,"1,1,1,2-Tetrachloroethane",Dichloromethane
+0.32,Butyl acetate,Ethyl propionate
+0.3181818,1-Butanol,Butyl acetate
+0.3157895,Ethylbenzene,Chlorobenzene
+0.3157895,Butyl acetate,Pentane
+0.3157895,Butyl acetate,Hexane
+0.3125,o-Xylene,Chlorobenzene
+0.3125,Isobutanol,Isooctane
+0.3125,Acetic acid,Ethyl acetate
+0.3125,1-Propanol,2-Pentanone
+0.3076923,1-Propanol,Isobutanol
+0.3076923,1-Pentanol,Ethylene glycol
+0.3043478,1-Pentanol,Butyl acetate
+0.3,Ethanol,Pentane
+0.3,Ethanol,Hexane
+0.3,Butyl acetate,Octane
+0.3,Butyl acetate,Heptane
+0.3,"1,1,1,2-Tetrachloroethane","1,2-Dichloroethane"
+0.2941176,Ethyl acetate,Diethyl ether
+0.2941176,Acetone,Propyl acetate
+0.2916667,1-Hexanol,Butyl acetate
+0.2857143,Methanol,Ethanol
+0.2857143,Methanol,Acetone
+0.2857143,Methanol,2-Propanol
+0.2857143,1-Propanol,2-Butanone
+0.2857143,1-Propanol,2-Butanol
+0.2857143,1-Hexanol,Ethylene glycol
+0.2777778,Ethyl propionate,Diethyl ether
+0.2777778,Acetic acid,Propyl acetate
+0.2777778,2-Pentanone,Methyl acetate
+0.2727273,Isobutanol,Ethylene glycol
+0.2727273,Ethylene glycol,Glycerol
+0.2727273,Ethanol,Octane
+0.2727273,Ethanol,Heptane
+0.2727273,Ethanol,Diethyl ether
+0.2727273,Cyclohexanone,NMP
+0.2727273,Cyclohexane,Methylcyclohexane
+0.2727273,Cyclohexane,Cyclohexanone
+0.2727273,Benzene,Toluene
+0.2727273,Benzene,Chlorobenzene
+0.2727273,2-Pentanone,Ethyl propionate
+0.2666667,Ethanol,2-Pentanone
+0.2666667,Diethyl ether,Diglyme
+0.2666667,2-Butanol,Glycerol
+0.2631579,Acetone,Butyl acetate
+0.2631579,1-Propanol,Propyl acetate
+0.2631579,1-Butanol,2-Pentanone
+0.25,Methyl acetate,Ethyl propionate
+0.25,Methanol,Acetic acid
+0.25,Ethanol,Propionitrile
+0.25,Ethanol,Glycerol
+0.25,Ethanol,Ethyl acetate
+0.25,Diethyl ether,Pentane
+0.25,Diethyl ether,Hexane
+0.25,Acetic acid,Butyl acetate
+0.25,2-Propanol,Glycerol
+0.25,2-Pentanone,Pentane
+0.25,2-Pentanone,Hexane
+0.25,2-Butanol,2-Butanone
+0.25,1-Pentanol,2-Pentanone
+0.25,1-Butanol,Isobutanol
+0.2380952,Ethylbenzene,m-Xylene
+0.2380952,1-Propanol,Butyl acetate
+0.2380952,1-Hexanol,2-Pentanone
+0.2352941,Isobutanol,1-Pentanol
+0.2352941,Ethanol,Ethyl propionate
+0.2352941,Acetone,Ethyl propionate
+0.2352941,2-Pentanone,Octane
+0.2352941,2-Pentanone,Heptane
+0.2352941,1-Butanol,2-Butanone
+0.2352941,1-Butanol,2-Butanol
+0.2307692,Pentane,Propionitrile
+0.2307692,Hexane,Propionitrile
+0.2307692,Diethyl ether,Octane
+0.2307692,Diethyl ether,Heptane
+0.2307692,1-Propanol,Diethyl ether
+0.2272727,1-Butanol,Propyl acetate
+0.2222222,Methanol,1-Propanol
+0.2222222,Isobutanol,1-Hexanol
+0.2222222,Ethylbenzene,p-Xylene
+0.2222222,Ethanol,Propyl acetate
+0.2222222,Cyclohexane,Tetrahydrofuran
+0.2222222,Acetic acid,Ethyl propionate
+0.2222222,2-Butanol,Isooctane
+0.2222222,2-Butanol,1-Pentanol
+0.2222222,1-Propanol,Ethyl acetate
+0.2222222,1-Pentanol,2-Butanone
+0.2173913,1-Pentanol,Propyl acetate
+0.2142857,Octane,Propionitrile
+0.2142857,Heptane,Propionitrile
+0.2142857,Diethyl ether,Propionitrile
+0.2142857,Benzene,Ethylbenzene
+0.2142857,2-Butanone,Pentane
+0.2142857,2-Butanone,Hexane
+0.2142857,2-Butanol,Pentane
+0.2142857,2-Butanol,Hexane
+0.2142857,1-Propanol,Propionitrile
+0.2142857,1-Propanol,Glycerol
+0.2105263,m-Xylene,Chlorobenzene
+0.2105263,Propyl acetate,Pentane
+0.2105263,Propyl acetate,Hexane
+0.2105263,2-Butanol,2-Pentanone
+0.2105263,2-Butanol,1-Hexanol
+0.2105263,1-Propanol,Ethyl propionate
+0.2105263,1-Hexanol,2-Butanone
+0.2083333,1-Hexanol,Propyl acetate
+0.2,Propyl acetate,Octane
+0.2,Propyl acetate,Heptane
+0.2,Propyl acetate,Diethyl ether
+0.2,Methyl acetate,MTBE
+0.2,Methanol,Isobutanol
+0.2,Ethanol,Butyl acetate
+0.2,Ethanol,Acetone
+0.2,Ethanol,2-Propanol
+0.2,Acetone,DMSO
+0.2,Acetone,2-Propanol
+0.2,2-Propanol,Isooctane
+0.2,2-Butanone,Octane
+0.2,2-Butanone,Heptane
+0.2,2-Butanone,Diethyl ether
+0.2,2-Butanol,Octane
+0.2,2-Butanol,Heptane
+0.2,2-Butanol,Ethyl acetate
+0.2,2-Butanol,Diethyl ether
+0.1904762,2-Butanol,Ethyl propionate
+0.1904762,1-Butanol,Ethyl acetate
+0.1875,p-Xylene,Chlorobenzene
+0.1875,MTBE,Diglyme
+0.1875,Isobutanol,2-Butanone
+0.1875,2-Butanone,Propionitrile
+0.1875,2-Butanol,Propionitrile
+0.1875,1-Butanol,Diethyl ether
+0.1818182,Methanol,Methyl acetate
+0.1818182,Methanol,2-Butanone
+0.1818182,Methanol,2-Butanol
+0.1818182,Ethanol,Acetic acid
+0.1818182,Butyl acetate,Diethyl ether
+0.1818182,Benzene,o-Xylene
+0.1818182,Acetic acid,DMSO
+0.1818182,Acetic acid,2-Propanol
+0.1818182,2-Butanol,Propyl acetate
+0.1818182,1-Pentanol,Ethyl acetate
+0.1818182,1-Butanol,Ethyl propionate
+0.1764706,MTBE,Isooctane
+0.1764706,Ethanol,Ethylbenzene
+0.1764706,1-Pentanol,Diethyl ether
+0.1764706,1-Butanol,Propionitrile
+0.1764706,1-Butanol,Glycerol
+0.173913,Propyl acetate,Diglyme
+0.173913,1-Pentanol,Ethyl propionate
+0.173913,1-Hexanol,Ethyl acetate
+0.1666667,Water,Acetonitrile
+0.1666667,Pentane,Ethylbenzene
+0.1666667,Methyl acetate,Diglyme
+0.1666667,Methanol,1-Butanol
+0.1666667,Hexane,Ethylbenzene
+0.1666667,Ethyl acetate,Pentane
+0.1666667,Ethyl acetate,Hexane
+0.1666667,Acetone,1-Propanol
+0.1666667,2-Pentanone,Diethyl ether
+0.1666667,2-Butanol,Butyl acetate
+0.1666667,1-Propanol,2-Propanol
+0.1666667,1-Pentanol,Propionitrile
+0.1666667,1-Pentanol,Glycerol
+0.1666667,1-Hexanol,Ethyl propionate
+0.1666667,1-Hexanol,Diethyl ether
+0.16,Butyl acetate,Diglyme
+0.1578947,Octane,Ethylbenzene
+0.1578947,Isobutanol,2-Pentanone
+0.1578947,Heptane,Ethylbenzene
+0.1578947,Ethyl propionate,Pentane
+0.1578947,Ethyl propionate,Hexane
+0.1578947,Ethyl acetate,Octane
+0.1578947,Ethyl acetate,Heptane
+0.1578947,Diethyl ether,Ethylbenzene
+0.1578947,Cyclohexanone,Methylcyclohexane
+0.1578947,2-Pentanone,Propionitrile
+0.1578947,1-Propanol,Ethylbenzene
+0.1578947,1-Hexanol,Propionitrile
+0.1578947,1-Hexanol,Glycerol
+0.1538462,Methanol,1-Pentanol
+0.1538462,Ethylene glycol,2-Butanone
+0.1538462,DMF,DMSO
+0.1538462,Benzene,m-Xylene
+0.1538462,Acetone,Isobutanol
+0.1538462,Acetone,DMF
+0.1538462,Acetic acid,1-Propanol
+0.1538462,2-Butanol,Ethylene glycol
+0.15,Isobutanol,Ethyl acetate
+0.15,Ethylbenzene,Propionitrile
+0.15,Ethyl propionate,Octane
+0.15,Ethyl propionate,Heptane
+0.15,Ethyl acetate,Propionitrile
+0.1428571,Methyl acetate,DMSO
+0.1428571,Methanol,Ethylene glycol
+0.1428571,Methanol,2-Pentanone
+0.1428571,Methanol,1-Hexanol
+0.1428571,Isobutanol,Pentane
+0.1428571,Isobutanol,Hexane
+0.1428571,Isobutanol,Ethyl propionate
+0.1428571,Ethyl propionate,Propionitrile
+0.1428571,Ethanol,Methyl acetate
+0.1428571,Diethyl ether,MTBE
+0.1428571,Dichloromethane,Chloroform
+0.1428571,Acetone,2-Butanol
+0.1428571,Acetic acid,Isobutanol
+0.1428571,Acetic acid,DMF
+0.1428571,2-Propanol,Methyl acetate
+0.1428571,2-Propanol,2-Butanone
+0.1428571,2-Butanone,Ethylbenzene
+0.1428571,2-Butanone,DMSO
+0.1428571,2-Butanol,Ethylbenzene
+0.1363636,Propyl acetate,Propionitrile
+0.1363636,Isobutanol,Propyl acetate
+0.1363636,Ethyl acetate,Diglyme
+0.1363636,1-Butanol,Ethylbenzene
+0.1333333,Methanol,Ethyl acetate
+0.1333333,Isobutanol,Octane
+0.1333333,Isobutanol,Heptane
+0.1333333,Isobutanol,Diethyl ether
+0.1333333,Ethanol,Diglyme
+0.1333333,Acetone,1-Butanol
+0.1333333,Acetic acid,2-Butanol
+0.1333333,2-Propanol,1-Butanol
+0.1304348,Ethyl propionate,Diglyme
+0.1304348,1-Pentanol,Ethylbenzene
+0.125,m-Xylene,Acetonitrile
+0.125,Methyl acetate,Diethyl ether
+0.125,Methanol,Ethyl propionate
+0.125,Methanol,DMSO
+0.125,Methanol,Acetonitrile
+0.125,Isobutanol,Propionitrile
+0.125,Isobutanol,Butyl acetate
+0.125,Ethylene glycol,Dichloromethane
+0.125,Ethylene glycol,2-Pentanone
+0.125,Ethanol,Isooctane
+0.125,Diglyme,Pentane
+0.125,Diglyme,Hexane
+0.125,Cyclohexane,"1,4-Dioxane"
+0.125,Chloroform,"1,2-Dichloroethane"
+0.125,Butyl acetate,Propionitrile
+0.125,Acetone,1-Pentanol
+0.125,Acetic acid,Toluene
+0.125,Acetic acid,1-Butanol
+0.125,2-Propanol,1-Pentanol
+0.125,2-Pentanone,Ethylbenzene
+0.125,1-Propanol,Methyl acetate
+0.125,1-Hexanol,Ethylbenzene
+0.12,Methylcyclohexane,NMP
+0.12,Ethyl acetate,Ethylbenzene
+0.1176471,Tetrahydrofuran,Methylcyclohexane
+0.1176471,Pentane,Isooctane
+0.1176471,Methyl acetate,DMF
+0.1176471,Methanol,Propyl acetate
+0.1176471,Isobutanol,Methyl acetate
+0.1176471,Hexane,Isooctane
+0.1176471,Glycerol,2-Butanone
+0.1176471,Ethylene glycol,Ethyl acetate
+0.1176471,Diglyme,Octane
+0.1176471,Diglyme,Heptane
+0.1176471,Cyclohexanone,Tetrahydrofuran
+0.1176471,Acetone,1-Hexanol
+0.1176471,Acetic acid,1-Pentanol
+0.1176471,2-Propanol,2-Pentanone
+0.1176471,2-Propanol,1-Hexanol
+0.1176471,2-Pentanone,DMSO
+0.1176471,2-Butanone,DMF
+0.1176471,1-Propanol,Diglyme
+0.1176471,"1,1,1,2-Tetrachloroethane",1-Butanol
+0.1153846,Ethyl propionate,Ethylbenzene
+0.1111111,Water,Propionitrile
+0.1111111,Propyl acetate,Ethylbenzene
+0.1111111,Octane,Isooctane
+0.1111111,Methanol,Pentane
+0.1111111,Methanol,Hexane
+0.1111111,Isobutanol,Diglyme
+0.1111111,Heptane,Isooctane
+0.1111111,Ethylene glycol,Ethyl propionate
+0.1111111,Ethylene glycol,"1,2-Dichloroethane"
+0.1111111,Ethyl acetate,DMSO
+0.1111111,Ethanol,Dichloromethane
+0.1111111,Diglyme,Propionitrile
+0.1111111,Diethyl ether,Isooctane
+0.1111111,Cyclohexane,NMP
+0.1111111,Acetic acid,Benzene
+0.1111111,Acetic acid,1-Hexanol
+0.1111111,2-Propanol,Ethyl acetate
+0.1111111,2-Propanol,Chloroform
+0.1111111,2-Butanol,Methyl acetate
+0.1111111,1-Propanol,Isooctane
+0.1111111,"1,1,1,2-Tetrachloroethane",Isooctane
+0.1111111,"1,1,1,2-Tetrachloroethane",1-Pentanol
+0.1052632,Methanol,Butyl acetate
+0.1052632,Isooctane,Propionitrile
+0.1052632,Glycerol,Isooctane
+0.1052632,Ethylene glycol,Propyl acetate
+0.1052632,Ethyl propionate,DMSO
+0.1052632,Acetic acid,Ethylbenzene
+0.1052632,2-Propanol,Ethyl propionate
+0.1052632,2-Butanone,Diglyme
+0.1052632,2-Butanol,Diglyme
+0.1052632,1-Butanol,Methyl acetate
+0.1052632,"1,1,1,2-Tetrachloroethane",1-Hexanol
+0.1034483,Butyl acetate,Ethylbenzene
+0.1,Propyl acetate,DMSO
+0.1,Pentane,Dichloromethane
+0.1,Methanol,p-Xylene
+0.1,Methanol,Octane
+0.1,Methanol,MTBE
+0.1,Methanol,Heptane
+0.1,Methanol,Diethyl ether
+0.1,Hexane,Dichloromethane
+0.1,Glycerol,2-Pentanone
+0.1,Ethyl acetate,p-Xylene
+0.1,Ethyl acetate,MTBE
+0.1,Ethanol,"1,2-Dichloroethane"
+0.1,Benzene,p-Xylene
+0.1,Acetone,Ethylene glycol
+0.1,2-Propanol,Propyl acetate
+0.1,2-Propanol,Ethylene glycol
+0.1,2-Pentanone,DMF
+0.1,2-Butanone,Isooctane
+0.1,1-Pentanol,Methyl acetate
+0.1,1-Butanol,Diglyme
+0.0952381,Isobutanol,Ethylbenzene
+0.0952381,Glycerol,Ethyl acetate
+0.0952381,Ethylene glycol,Butyl acetate
+0.0952381,Ethyl propionate,p-Xylene
+0.0952381,Ethyl propionate,MTBE
+0.0952381,Ethyl acetate,DMF
+0.0952381,Diglyme,Isooctane
+0.0952381,DMSO,NMP
+0.0952381,Acetone,NMP
+0.0952381,1-Pentanol,Diglyme
+0.0952381,1-Hexanol,Methyl acetate
+0.0952381,1-Butanol,Isooctane
+0.09090909,Propyl acetate,MTBE
+0.09090909,Pentane,"1,2-Dichloroethane"
+0.09090909,Octane,Dichloromethane
+0.09090909,Methanol,Propionitrile
+0.09090909,Methanol,Glycerol
+0.09090909,Methanol,DMF
+0.09090909,Hexane,"1,2-Dichloroethane"
+0.09090909,Heptane,Dichloromethane
+0.09090909,Glycerol,Ethyl propionate
+0.09090909,Ethylene glycol,Pentane
+0.09090909,Ethylene glycol,Hexane
+0.09090909,Ethyl propionate,DMF
+0.09090909,Ethyl acetate,o-Xylene
+0.09090909,Ethanol,DMSO
+0.09090909,Ethanol,Acetonitrile
+0.09090909,Diethyl ether,Dichloromethane
+0.09090909,Butyl acetate,DMSO
+0.09090909,Acetonitrile,DMSO
+0.09090909,Acetone,Acetonitrile
+0.09090909,Acetic acid,NMP
+0.09090909,Acetic acid,Ethylene glycol
+0.09090909,2-Propanol,DMSO
+0.09090909,2-Propanol,Butyl acetate
+0.09090909,2-Propanol,Acetonitrile
+0.09090909,2-Pentanone,Diglyme
+0.09090909,1-Propanol,Dichloromethane
+0.09090909,1-Pentanol,Isooctane
+0.09090909,1-Hexanol,Diglyme
+0.09090909,"1,1,1,2-Tetrachloroethane",Chloroform
+0.08695652,p-Xylene,NMP
+0.08695652,Tetrahydrofuran,NMP
+0.08695652,Propyl acetate,DMF
+0.08695652,Glycerol,Propyl acetate
+0.08695652,Ethyl propionate,o-Xylene
+0.08695652,Ethyl acetate,Toluene
+0.08695652,Diglyme,Ethylbenzene
+0.08695652,2-Pentanone,Isooctane
+0.08695652,1-Hexanol,Isooctane
+0.08333333,Propionitrile,Dichloromethane
+0.08333333,Pentane,DMSO
+0.08333333,Pentane,Acetonitrile
+0.08333333,Octane,"1,2-Dichloroethane"
+0.08333333,Methanol,o-Xylene
+0.08333333,Isooctane,Ethylbenzene
+0.08333333,Isobutanol,Dichloromethane
+0.08333333,Isobutanol,Chloroform
+0.08333333,Hexane,DMSO
+0.08333333,Hexane,Acetonitrile
+0.08333333,Heptane,"1,2-Dichloroethane"
+0.08333333,Glycerol,Dichloromethane
+0.08333333,Glycerol,Chloroform
+0.08333333,Ethylene glycol,Octane
+0.08333333,Ethylene glycol,Heptane
+0.08333333,Ethylene glycol,Diethyl ether
+0.08333333,Ethyl propionate,Toluene
+0.08333333,Ethyl acetate,m-Xylene
+0.08333333,Ethyl acetate,Isooctane
+0.08333333,Diethyl ether,"1,2-Dichloroethane"
+0.08333333,DMF,NMP
+0.08333333,Butyl acetate,MTBE
+0.08333333,Acetone,Pentane
+0.08333333,Acetone,Hexane
+0.08333333,Acetic acid,Acetonitrile
+0.08333333,2-Propanol,Pentane
+0.08333333,2-Propanol,Hexane
+0.08333333,1-Propanol,"1,2-Dichloroethane"
+0.08333333,"1,4-Dioxane",Pentane
+0.08333333,"1,1,1,2-Tetrachloroethane",Ethylene glycol
+0.08,o-Xylene,NMP
+0.08,Methyl acetate,NMP
+0.08,Glycerol,Butyl acetate
+0.08,Ethyl propionate,m-Xylene
+0.08,Ethyl propionate,Isooctane
+0.08,Butyl acetate,DMF
+0.08,2-Butanone,NMP
+0.07692308,p-Xylene,DMSO
+0.07692308,p-Xylene,Acetonitrile
+0.07692308,Toluene,NMP
+0.07692308,Propyl acetate,Isooctane
+0.07692308,Propionitrile,"1,2-Dichloroethane"
+0.07692308,Octane,DMSO
+0.07692308,Octane,Acetonitrile
+0.07692308,Methanol,Toluene
+0.07692308,Methanol,Methylcyclohexane
+0.07692308,Methanol,Diglyme
+0.07692308,MTBE,DMSO
+0.07692308,MTBE,Acetonitrile
+0.07692308,Isobutanol,"1,2-Dichloroethane"
+0.07692308,Heptane,DMSO
+0.07692308,Heptane,Acetonitrile
+0.07692308,Glycerol,"1,2-Dichloroethane"
+0.07692308,Ethylene glycol,Propionitrile
+0.07692308,Ethanol,p-Xylene
+0.07692308,Ethanol,MTBE
+0.07692308,Ethanol,"1,1,1,2-Tetrachloroethane"
+0.07692308,Diethyl ether,DMSO
+0.07692308,Diethyl ether,Acetonitrile
+0.07692308,Acetone,p-Xylene
+0.07692308,Acetone,Octane
+0.07692308,Acetone,MTBE
+0.07692308,Acetone,Heptane
+0.07692308,Acetone,Diethyl ether
+0.07692308,Acetic acid,Pentane
+0.07692308,Acetic acid,Hexane
+0.07692308,2-Propanol,p-Xylene
+0.07692308,2-Propanol,Octane
+0.07692308,2-Propanol,MTBE
+0.07692308,2-Propanol,Heptane
+0.07692308,2-Propanol,Diethyl ether
+0.07692308,2-Butanone,Dichloromethane
+0.07692308,2-Butanol,Dichloromethane
+0.07692308,2-Butanol,Chloroform
+0.07692308,1-Propanol,DMSO
+0.07692308,1-Propanol,Acetonitrile
+0.07407407,m-Xylene,NMP
+0.07142857,Tetrahydrofuran,Pentane
+0.07142857,Propionitrile,DMSO
+0.07142857,Pentane,p-Xylene
+0.07142857,Methanol,m-Xylene
+0.07142857,Methanol,Isooctane
+0.07142857,MTBE,Pentane
+0.07142857,MTBE,Hexane
+0.07142857,Isobutanol,DMSO
+0.07142857,Isobutanol,Acetonitrile
+0.07142857,Hexane,p-Xylene
+0.07142857,Ethylene glycol,Methyl acetate
+0.07142857,Ethanol,DMF
+0.07142857,Diglyme,Dichloromethane
+0.07142857,Dichloromethane,Chlorobenzene
+0.07142857,Chloroform,Chlorobenzene
+0.07142857,Butyl acetate,Isooctane
+0.07142857,Acetonitrile,DMF
+0.07142857,Acetone,Propionitrile
+0.07142857,Acetone,Glycerol
+0.07142857,Acetic acid,p-Xylene
+0.07142857,Acetic acid,Octane
+0.07142857,Acetic acid,MTBE
+0.07142857,Acetic acid,Heptane
+0.07142857,Acetic acid,Diethyl ether
+0.07142857,2-Propanol,Propionitrile
+0.07142857,2-Propanol,DMF
+0.07142857,2-Pentanone,NMP
+0.07142857,2-Butanone,"1,2-Dichloroethane"
+0.07142857,2-Butanol,"1,2-Dichloroethane"
+0.07142857,1-Butanol,Dichloromethane
+0.07142857,"1,1,1,2-Tetrachloroethane",Pentane
+0.07142857,"1,1,1,2-Tetrachloroethane",Hexane
+0.06896552,Ethylbenzene,NMP
+0.06896552,Ethyl acetate,NMP
+0.06666667,o-Xylene,DMSO
+0.06666667,o-Xylene,Acetonitrile
+0.06666667,Pentane,DMF
+0.06666667,Octane,p-Xylene
+0.06666667,Methyl acetate,Acetonitrile
+0.06666667,MTBE,p-Xylene
+0.06666667,MTBE,Octane
+0.06666667,MTBE,Heptane
+0.06666667,Isooctane,Dichloromethane
+0.06666667,Isooctane,Chloroform
+0.06666667,Hexane,DMF
+0.06666667,Heptane,p-Xylene
+0.06666667,Glycerol,Pentane
+0.06666667,Glycerol,Hexane
+0.06666667,Ethylene glycol,Diglyme
+0.06666667,Ethyl propionate,NMP
+0.06666667,Ethanol,o-Xylene
+0.06666667,Diglyme,"1,2-Dichloroethane"
+0.06666667,Diethyl ether,p-Xylene
+0.06666667,Acetone,o-Xylene
+0.06666667,Acetic acid,Propionitrile
+0.06666667,Acetic acid,Glycerol
+0.06666667,2-Propanol,o-Xylene
+0.06666667,2-Butanone,Acetonitrile
+0.06666667,2-Butanol,DMSO
+0.06666667,2-Butanol,Acetonitrile
+0.06666667,1-Propanol,p-Xylene
+0.06666667,1-Propanol,MTBE
+0.06666667,1-Pentanol,Dichloromethane
+0.06666667,1-Butanol,"1,2-Dichloroethane"
+0.06666667,"1,2-Dichloroethane",Chlorobenzene
+0.06666667,"1,1,1,2-Tetrachloroethane",Octane
+0.06666667,"1,1,1,2-Tetrachloroethane",MTBE
+0.06666667,"1,1,1,2-Tetrachloroethane",Heptane
+0.06666667,"1,1,1,2-Tetrachloroethane",Diethyl ether
+0.06666667,"1,1,1,2-Tetrachloroethane",1-Propanol
+0.06451613,Propyl acetate,NMP
+0.0625,p-Xylene,Propionitrile
+0.0625,p-Xylene,DMF
+0.0625,Toluene,DMSO
+0.0625,Toluene,Acetonitrile
+0.0625,Pentane,o-Xylene
+0.0625,Octane,DMF
+0.0625,Methylcyclohexane,DMSO
+0.0625,Methylcyclohexane,Acetonitrile
+0.0625,Methyl acetate,Pentane
+0.0625,Methyl acetate,Hexane
+0.0625,Methanol,Ethylbenzene
+0.0625,MTBE,Propionitrile
+0.0625,MTBE,DMF
+0.0625,Isooctane,"1,2-Dichloroethane"
+0.0625,Isobutanol,p-Xylene
+0.0625,Isobutanol,MTBE
+0.0625,Hexane,o-Xylene
+0.0625,Heptane,DMF
+0.0625,Glycerol,Octane
+0.0625,Glycerol,Heptane
+0.0625,Glycerol,Diethyl ether
+0.0625,Ethylene glycol,Isooctane
+0.0625,Ethanol,Toluene
+0.0625,Ethanol,Methylcyclohexane
+0.0625,Diglyme,DMSO
+0.0625,Diglyme,Acetonitrile
+0.0625,Diethyl ether,DMF
+0.0625,Cyclohexanone,DMSO
+0.0625,Cyclohexanone,"1,4-Dioxane"
+0.0625,Acetone,Toluene
+0.0625,Acetone,Methylcyclohexane
+0.0625,Acetone,Diglyme
+0.0625,Acetone,Cyclohexanone
+0.0625,Acetic acid,o-Xylene
+0.0625,2-Propanol,Toluene
+0.0625,2-Propanol,Methylcyclohexane
+0.0625,2-Propanol,Diglyme
+0.0625,2-Pentanone,Dichloromethane
+0.0625,1-Propanol,DMF
+0.0625,1-Pentanol,"1,2-Dichloroethane"
+0.0625,1-Hexanol,Dichloromethane
+0.0625,1-Butanol,DMSO
+0.0625,1-Butanol,Acetonitrile
+0.0625,"1,4-Dioxane",Methylcyclohexane
+0.0625,"1,1,1,2-Tetrachloroethane",Propionitrile
+0.0625,"1,1,1,2-Tetrachloroethane",Isobutanol
+0.0625,"1,1,1,2-Tetrachloroethane",Glycerol
+0.06060606,Butyl acetate,NMP
+0.05882353,m-Xylene,DMSO
+0.05882353,Propionitrile,DMF
+0.05882353,Pentane,Toluene
+0.05882353,Pentane,Methylcyclohexane
+0.05882353,Octane,o-Xylene
+0.05882353,Methyl acetate,p-Xylene
+0.05882353,Methyl acetate,Octane
+0.05882353,Methyl acetate,Heptane
+0.05882353,MTBE,o-Xylene
+0.05882353,Isooctane,DMSO
+0.05882353,Isooctane,Acetonitrile
+0.05882353,Isobutanol,DMF
+0.05882353,Hexane,Toluene
+0.05882353,Hexane,Methylcyclohexane
+0.05882353,Heptane,o-Xylene
+0.05882353,Glycerol,Propionitrile
+0.05882353,Ethylbenzene,Dichloromethane
+0.05882353,Ethyl acetate,Dichloromethane
+0.05882353,Ethanol,m-Xylene
+0.05882353,Diethyl ether,o-Xylene
+0.05882353,Acetone,m-Xylene
+0.05882353,Acetone,Isooctane
+0.05882353,Acetic acid,Methylcyclohexane
+0.05882353,Acetic acid,Diglyme
+0.05882353,Acetic acid,Cyclohexanone
+0.05882353,Acetic acid,Chlorobenzene
+0.05882353,2-Propanol,m-Xylene
+0.05882353,2-Pentanone,"1,2-Dichloroethane"
+0.05882353,2-Butanone,p-Xylene
+0.05882353,2-Butanone,MTBE
+0.05882353,2-Butanol,p-Xylene
+0.05882353,2-Butanol,MTBE
+0.05882353,1-Propanol,o-Xylene
+0.05882353,1-Pentanol,DMSO
+0.05882353,1-Pentanol,Acetonitrile
+0.05882353,1-Hexanol,"1,2-Dichloroethane"
+0.05882353,"1,1,1,2-Tetrachloroethane",2-Butanone
+0.05882353,"1,1,1,2-Tetrachloroethane",2-Butanol
+0.05555556,o-Xylene,Propionitrile
+0.05555556,o-Xylene,DMF
+0.05555556,Pentane,m-Xylene
+0.05555556,Octane,Toluene
+0.05555556,Octane,Methylcyclohexane
+0.05555556,Methylcyclohexane,p-Xylene
+0.05555556,Methyl acetate,Propionitrile
+0.05555556,MTBE,Toluene
+0.05555556,MTBE,Methylcyclohexane
+0.05555556,Isobutanol,o-Xylene
+0.05555556,Hexane,m-Xylene
+0.05555556,Heptane,Toluene
+0.05555556,Heptane,Methylcyclohexane
+0.05555556,Glycerol,Methyl acetate
+0.05555556,Ethylene glycol,Ethylbenzene
+0.05555556,Ethylbenzene,"1,2-Dichloroethane"
+0.05555556,Ethyl propionate,Dichloromethane
+0.05555556,Ethyl acetate,"1,2-Dichloroethane"
+0.05555556,Diglyme,p-Xylene
+0.05555556,Diethyl ether,Toluene
+0.05555556,Diethyl ether,Methylcyclohexane
+0.05555556,Cyclohexanone,p-Xylene
+0.05555556,Acetic acid,m-Xylene
+0.05555556,Acetic acid,Isooctane
+0.05555556,2-Pentanone,Acetonitrile
+0.05555556,2-Butanol,DMF
+0.05555556,1-Propanol,Toluene
+0.05555556,1-Propanol,Methylcyclohexane
+0.05555556,1-Hexanol,DMSO
+0.05555556,1-Hexanol,Acetonitrile
+0.05555556,1-Butanol,p-Xylene
+0.05555556,1-Butanol,MTBE
+0.05555556,"1,1,1,2-Tetrachloroethane",Diglyme
+0.05555556,"1,1,1,2-Tetrachloroethane",Chlorobenzene
+0.05263158,Toluene,Propionitrile
+0.05263158,Toluene,DMF
+0.05263158,Propyl acetate,Dichloromethane
+0.05263158,Octane,m-Xylene
+0.05263158,Methylcyclohexane,Propionitrile
+0.05263158,Methylcyclohexane,DMF
+0.05263158,Methyl acetate,o-Xylene
+0.05263158,Methanol,NMP
+0.05263158,MTBE,m-Xylene
+0.05263158,Isooctane,p-Xylene
+0.05263158,Isobutanol,Toluene
+0.05263158,Isobutanol,Methylcyclohexane
+0.05263158,Heptane,m-Xylene
+0.05263158,Glycerol,Diglyme
+0.05263158,Ethylbenzene,DMSO
+0.05263158,Ethylbenzene,Acetonitrile
+0.05263158,Ethyl propionate,"1,2-Dichloroethane"
+0.05263158,Ethyl acetate,Acetonitrile
+0.05263158,Diglyme,DMF
+0.05263158,Diethyl ether,m-Xylene
+0.05263158,Cyclohexanone,DMF
+0.05263158,Acetone,Ethylbenzene
+0.05263158,2-Propanol,Ethylbenzene
+0.05263158,2-Butanone,o-Xylene
+0.05263158,2-Butanol,o-Xylene
+0.05263158,1-Propanol,m-Xylene
+0.05263158,1-Pentanol,p-Xylene
+0.05263158,1-Pentanol,MTBE
+0.05263158,1-Butanol,DMF
+0.05,m-Xylene,Propionitrile
+0.05,m-Xylene,DMF
+0.05,Propyl acetate,"1,2-Dichloroethane"
+0.05,Methylcyclohexane,o-Xylene
+0.05,Methyl acetate,Toluene
+0.05,Methyl acetate,Methylcyclohexane
+0.05,Isooctane,DMF
+0.05,Isobutanol,m-Xylene
+0.05,Ethyl propionate,Acetonitrile
+0.05,Diglyme,o-Xylene
+0.05,Cyclohexanone,o-Xylene
+0.05,Cyclohexanone,Methyl acetate
+0.05,2-Pentanone,p-Xylene
+0.05,2-Pentanone,Tetrahydrofuran
+0.05,2-Pentanone,MTBE
+0.05,2-Butanone,Toluene
+0.05,2-Butanone,Methylcyclohexane
+0.05,2-Butanone,Cyclohexanone
+0.05,2-Butanol,Toluene
+0.05,2-Butanol,Methylcyclohexane
+0.05,1-Pentanol,DMF
+0.05,1-Hexanol,p-Xylene
+0.05,1-Hexanol,MTBE
+0.05,1-Butanol,o-Xylene
+0.05,"1,1,1,2-Tetrachloroethane",2-Pentanone
+0.04761905,Propyl acetate,Acetonitrile
+0.04761905,Methylcyclohexane,Toluene
+0.04761905,Methyl acetate,m-Xylene
+0.04761905,Methyl acetate,Isooctane
+0.04761905,MTBE,Ethylbenzene
+0.04761905,Isooctane,o-Xylene
+0.04761905,Diglyme,Toluene
+0.04761905,Diglyme,Methylcyclohexane
+0.04761905,Cyclohexanone,Toluene
+0.04761905,Cyclohexanone,Chlorobenzene
+0.04761905,Butyl acetate,Dichloromethane
+0.04761905,2-Butanone,m-Xylene
+0.04761905,2-Butanol,m-Xylene
+0.04761905,1-Pentanol,o-Xylene
+0.04761905,1-Hexanol,DMF
+0.04761905,1-Butanol,Toluene
+0.04761905,1-Butanol,Methylcyclohexane
+0.04761905,"1,1,1,2-Tetrachloroethane",Ethylbenzene
+0.04761905,"1,1,1,2-Tetrachloroethane",Ethyl acetate
+0.04545455,Methylcyclohexane,m-Xylene
+0.04545455,Isooctane,Toluene
+0.04545455,Isooctane,Methylcyclohexane
+0.04545455,Glycerol,Ethylbenzene
+0.04545455,Ethylbenzene,DMF
+0.04545455,Ethanol,NMP
+0.04545455,Diglyme,m-Xylene
+0.04545455,Cyclohexanone,m-Xylene
+0.04545455,Butyl acetate,"1,2-Dichloroethane"
+0.04545455,Acetonitrile,NMP
+0.04545455,2-Propanol,NMP
+0.04545455,2-Pentanone,o-Xylene
+0.04545455,1-Pentanol,Toluene
+0.04545455,1-Pentanol,Methylcyclohexane
+0.04545455,1-Hexanol,o-Xylene
+0.04545455,1-Butanol,m-Xylene
+0.04545455,"1,4-Dioxane",NMP
+0.04545455,"1,1,1,2-Tetrachloroethane",Ethyl propionate
+0.04347826,Propyl acetate,p-Xylene
+0.04347826,Pentane,NMP
+0.04347826,Methyl acetate,Ethylbenzene
+0.04347826,Isooctane,m-Xylene
+0.04347826,Hexane,NMP
+0.04347826,Butyl acetate,Acetonitrile
+0.04347826,2-Pentanone,Toluene
+0.04347826,2-Pentanone,Methylcyclohexane
+0.04347826,2-Pentanone,Cyclohexanone
+0.04347826,1-Pentanol,m-Xylene
+0.04347826,1-Hexanol,Toluene
+0.04347826,1-Hexanol,Methylcyclohexane
+0.04347826,"1,1,1,2-Tetrachloroethane",Propyl acetate
+0.04166667,Octane,NMP
+0.04166667,Methylcyclohexane,Ethylbenzene
+0.04166667,MTBE,NMP
+0.04166667,Heptane,NMP
+0.04166667,Ethyl acetate,Methylcyclohexane
+0.04166667,Diethyl ether,NMP
+0.04166667,Cyclohexanone,Ethylbenzene
+0.04166667,Cyclohexanone,Ethyl acetate
+0.04166667,2-Pentanone,m-Xylene
+0.04166667,1-Propanol,NMP
+0.04166667,1-Hexanol,m-Xylene
+0.04,Propyl acetate,o-Xylene
+0.04,Propionitrile,NMP
+0.04,Isobutanol,NMP
+0.04,Ethyl propionate,Methylcyclohexane
+0.04,Cyclohexanone,Ethyl propionate
+0.04,Butyl acetate,p-Xylene
+0.04,"1,1,1,2-Tetrachloroethane",Butyl acetate
+0.03846154,Propyl acetate,Toluene
+0.03846154,Propyl acetate,Methylcyclohexane
+0.03846154,Cyclohexanone,Propyl acetate
+0.03846154,2-Butanol,NMP
+0.03703704,Propyl acetate,m-Xylene
+0.03703704,Diglyme,NMP
+0.03703704,Chlorobenzene,NMP
+0.03703704,Butyl acetate,o-Xylene
+0.03703704,1-Butanol,NMP
+0.03571429,Isooctane,NMP
+0.03571429,Cyclohexanone,Butyl acetate
+0.03571429,Butyl acetate,Toluene
+0.03571429,Butyl acetate,Methylcyclohexane
+0.03571429,1-Pentanol,NMP
+0.03448276,Butyl acetate,m-Xylene
+0.03448276,1-Hexanol,NMP
+0.0,p-Xylene,Dichloromethane
+0.0,p-Xylene,Chloroform
+0.0,p-Xylene,"1,2-Dichloroethane"
+0.0,o-Xylene,Dichloromethane
+0.0,o-Xylene,Chloroform
+0.0,o-Xylene,"1,2-Dichloroethane"
+0.0,m-Xylene,Dichloromethane
+0.0,m-Xylene,Chloroform
+0.0,m-Xylene,"1,2-Dichloroethane"
+0.0,Water,p-Xylene
+0.0,Water,o-Xylene
+0.0,Water,m-Xylene
+0.0,Water,Toluene
+0.0,Water,Tetrahydrofuran
+0.0,Water,Propyl acetate
+0.0,Water,Pentane
+0.0,Water,Octane
+0.0,Water,NMP
+0.0,Water,Methylcyclohexane
+0.0,Water,Methyl acetate
+0.0,Water,Methanol
+0.0,Water,MTBE
+0.0,Water,Isooctane
+0.0,Water,Isobutanol
+0.0,Water,Hexane
+0.0,Water,Heptane
+0.0,Water,Glycerol
+0.0,Water,Ethylene glycol
+0.0,Water,Ethylbenzene
+0.0,Water,Ethyl propionate
+0.0,Water,Ethyl acetate
+0.0,Water,Ethanol
+0.0,Water,Diglyme
+0.0,Water,Diethyl ether
+0.0,Water,Dichloromethane
+0.0,Water,DMSO
+0.0,Water,DMF
+0.0,Water,Cyclohexanone
+0.0,Water,Cyclohexane
+0.0,Water,Chloroform
+0.0,Water,Chlorobenzene
+0.0,Water,Butyl acetate
+0.0,Water,Benzene
+0.0,Water,Acetone
+0.0,Water,Acetic acid
+0.0,Water,2-Propanol
+0.0,Water,2-Pentanone
+0.0,Water,2-Butanone
+0.0,Water,2-Butanol
+0.0,Water,1-Propanol
+0.0,Water,1-Pentanol
+0.0,Water,1-Hexanol
+0.0,Water,1-Butanol
+0.0,Water,"1,4-Dioxane"
+0.0,Water,"1,2-Dichloroethane"
+0.0,Water,"1,1,1,2-Tetrachloroethane"
+0.0,Toluene,Dichloromethane
+0.0,Toluene,Chloroform
+0.0,Toluene,"1,2-Dichloroethane"
+0.0,Tetrahydrofuran,p-Xylene
+0.0,Tetrahydrofuran,o-Xylene
+0.0,Tetrahydrofuran,m-Xylene
+0.0,Tetrahydrofuran,Toluene
+0.0,Tetrahydrofuran,Propionitrile
+0.0,Tetrahydrofuran,Octane
+0.0,Tetrahydrofuran,MTBE
+0.0,Tetrahydrofuran,Isooctane
+0.0,Tetrahydrofuran,Hexane
+0.0,Tetrahydrofuran,Heptane
+0.0,Tetrahydrofuran,Ethylbenzene
+0.0,Tetrahydrofuran,Diglyme
+0.0,Tetrahydrofuran,Dichloromethane
+0.0,Tetrahydrofuran,DMSO
+0.0,Tetrahydrofuran,DMF
+0.0,Tetrahydrofuran,Chloroform
+0.0,Tetrahydrofuran,Chlorobenzene
+0.0,Tetrahydrofuran,Acetonitrile
+0.0,Tetrahydrofuran,"1,2-Dichloroethane"
+0.0,Propyl acetate,Tetrahydrofuran
+0.0,Propyl acetate,Chloroform
+0.0,Propyl acetate,Chlorobenzene
+0.0,Propyl acetate,"1,4-Dioxane"
+0.0,Propionitrile,Chloroform
+0.0,Propionitrile,Chlorobenzene
+0.0,Pentane,Chloroform
+0.0,Pentane,Chlorobenzene
+0.0,Octane,Chloroform
+0.0,Octane,Chlorobenzene
+0.0,Methylcyclohexane,Dichloromethane
+0.0,Methylcyclohexane,Chloroform
+0.0,Methylcyclohexane,Chlorobenzene
+0.0,Methylcyclohexane,"1,2-Dichloroethane"
+0.0,Methyl acetate,Tetrahydrofuran
+0.0,Methyl acetate,Dichloromethane
+0.0,Methyl acetate,Chloroform
+0.0,Methyl acetate,Chlorobenzene
+0.0,Methyl acetate,"1,4-Dioxane"
+0.0,Methyl acetate,"1,2-Dichloroethane"
+0.0,Methanol,Tetrahydrofuran
+0.0,Methanol,Dichloromethane
+0.0,Methanol,Cyclohexanone
+0.0,Methanol,Cyclohexane
+0.0,Methanol,Chloroform
+0.0,Methanol,Chlorobenzene
+0.0,Methanol,Benzene
+0.0,Methanol,"1,4-Dioxane"
+0.0,Methanol,"1,2-Dichloroethane"
+0.0,Methanol,"1,1,1,2-Tetrachloroethane"
+0.0,MTBE,Dichloromethane
+0.0,MTBE,Chloroform
+0.0,MTBE,Chlorobenzene
+0.0,MTBE,"1,2-Dichloroethane"
+0.0,Isooctane,Chlorobenzene
+0.0,Isobutanol,Tetrahydrofuran
+0.0,Isobutanol,Cyclohexanone
+0.0,Isobutanol,Chlorobenzene
+0.0,Isobutanol,"1,4-Dioxane"
+0.0,Hexane,Chloroform
+0.0,Hexane,Chlorobenzene
+0.0,Heptane,Chloroform
+0.0,Heptane,Chlorobenzene
+0.0,Glycerol,p-Xylene
+0.0,Glycerol,o-Xylene
+0.0,Glycerol,m-Xylene
+0.0,Glycerol,Toluene
+0.0,Glycerol,Tetrahydrofuran
+0.0,Glycerol,NMP
+0.0,Glycerol,Methylcyclohexane
+0.0,Glycerol,MTBE
+0.0,Glycerol,DMSO
+0.0,Glycerol,DMF
+0.0,Glycerol,Cyclohexanone
+0.0,Glycerol,Chlorobenzene
+0.0,Glycerol,Acetonitrile
+0.0,Glycerol,"1,4-Dioxane"
+0.0,Ethylene glycol,p-Xylene
+0.0,Ethylene glycol,o-Xylene
+0.0,Ethylene glycol,m-Xylene
+0.0,Ethylene glycol,Toluene
+0.0,Ethylene glycol,Tetrahydrofuran
+0.0,Ethylene glycol,NMP
+0.0,Ethylene glycol,Methylcyclohexane
+0.0,Ethylene glycol,MTBE
+0.0,Ethylene glycol,DMSO
+0.0,Ethylene glycol,DMF
+0.0,Ethylene glycol,Cyclohexanone
+0.0,Ethylene glycol,Chloroform
+0.0,Ethylene glycol,Chlorobenzene
+0.0,Ethylene glycol,Acetonitrile
+0.0,Ethylene glycol,"1,4-Dioxane"
+0.0,Ethylbenzene,Chloroform
+0.0,Ethyl propionate,Tetrahydrofuran
+0.0,Ethyl propionate,Chloroform
+0.0,Ethyl propionate,Chlorobenzene
+0.0,Ethyl propionate,"1,4-Dioxane"
+0.0,Ethyl acetate,Tetrahydrofuran
+0.0,Ethyl acetate,Chloroform
+0.0,Ethyl acetate,Chlorobenzene
+0.0,Ethyl acetate,"1,4-Dioxane"
+0.0,Ethanol,Tetrahydrofuran
+0.0,Ethanol,Cyclohexanone
+0.0,Ethanol,Cyclohexane
+0.0,Ethanol,Chloroform
+0.0,Ethanol,Chlorobenzene
+0.0,Ethanol,Benzene
+0.0,Ethanol,"1,4-Dioxane"
+0.0,Diglyme,Chloroform
+0.0,Diglyme,Chlorobenzene
+0.0,Diethyl ether,Tetrahydrofuran
+0.0,Diethyl ether,Chloroform
+0.0,Diethyl ether,Chlorobenzene
+0.0,Diethyl ether,"1,4-Dioxane"
+0.0,Dichloromethane,NMP
+0.0,Dichloromethane,DMSO
+0.0,Dichloromethane,DMF
+0.0,Cyclohexanone,Propionitrile
+0.0,Cyclohexanone,Pentane
+0.0,Cyclohexanone,Octane
+0.0,Cyclohexanone,MTBE
+0.0,Cyclohexanone,Isooctane
+0.0,Cyclohexanone,Hexane
+0.0,Cyclohexanone,Heptane
+0.0,Cyclohexanone,Diglyme
+0.0,Cyclohexanone,Diethyl ether
+0.0,Cyclohexanone,Dichloromethane
+0.0,Cyclohexanone,Chloroform
+0.0,Cyclohexanone,Acetonitrile
+0.0,Cyclohexanone,"1,2-Dichloroethane"
+0.0,Cyclohexane,p-Xylene
+0.0,Cyclohexane,o-Xylene
+0.0,Cyclohexane,m-Xylene
+0.0,Cyclohexane,Toluene
+0.0,Cyclohexane,Propyl acetate
+0.0,Cyclohexane,Propionitrile
+0.0,Cyclohexane,Pentane
+0.0,Cyclohexane,Octane
+0.0,Cyclohexane,Methyl acetate
+0.0,Cyclohexane,MTBE
+0.0,Cyclohexane,Isooctane
+0.0,Cyclohexane,Isobutanol
+0.0,Cyclohexane,Hexane
+0.0,Cyclohexane,Heptane
+0.0,Cyclohexane,Glycerol
+0.0,Cyclohexane,Ethylene glycol
+0.0,Cyclohexane,Ethylbenzene
+0.0,Cyclohexane,Ethyl propionate
+0.0,Cyclohexane,Ethyl acetate
+0.0,Cyclohexane,Diglyme
+0.0,Cyclohexane,Diethyl ether
+0.0,Cyclohexane,Dichloromethane
+0.0,Cyclohexane,DMSO
+0.0,Cyclohexane,DMF
+0.0,Cyclohexane,Chloroform
+0.0,Cyclohexane,Chlorobenzene
+0.0,Cyclohexane,Butyl acetate
+0.0,Cyclohexane,Acetonitrile
+0.0,Cyclohexane,2-Propanol
+0.0,Cyclohexane,2-Pentanone
+0.0,Cyclohexane,2-Butanone
+0.0,Cyclohexane,2-Butanol
+0.0,Cyclohexane,1-Propanol
+0.0,Cyclohexane,1-Pentanol
+0.0,Cyclohexane,1-Hexanol
+0.0,Cyclohexane,1-Butanol
+0.0,Cyclohexane,"1,2-Dichloroethane"
+0.0,Cyclohexane,"1,1,1,2-Tetrachloroethane"
+0.0,Chloroform,NMP
+0.0,Chloroform,DMSO
+0.0,Chloroform,DMF
+0.0,Chlorobenzene,DMSO
+0.0,Chlorobenzene,DMF
+0.0,Butyl acetate,Tetrahydrofuran
+0.0,Butyl acetate,Chloroform
+0.0,Butyl acetate,Chlorobenzene
+0.0,Butyl acetate,"1,4-Dioxane"
+0.0,Benzene,Tetrahydrofuran
+0.0,Benzene,Propyl acetate
+0.0,Benzene,Propionitrile
+0.0,Benzene,Pentane
+0.0,Benzene,Octane
+0.0,Benzene,NMP
+0.0,Benzene,Methylcyclohexane
+0.0,Benzene,Methyl acetate
+0.0,Benzene,MTBE
+0.0,Benzene,Isooctane
+0.0,Benzene,Isobutanol
+0.0,Benzene,Hexane
+0.0,Benzene,Heptane
+0.0,Benzene,Glycerol
+0.0,Benzene,Ethylene glycol
+0.0,Benzene,Ethyl propionate
+0.0,Benzene,Ethyl acetate
+0.0,Benzene,Diglyme
+0.0,Benzene,Diethyl ether
+0.0,Benzene,Dichloromethane
+0.0,Benzene,DMSO
+0.0,Benzene,DMF
+0.0,Benzene,Cyclohexanone
+0.0,Benzene,Cyclohexane
+0.0,Benzene,Chloroform
+0.0,Benzene,Butyl acetate
+0.0,Benzene,Acetonitrile
+0.0,Benzene,2-Propanol
+0.0,Benzene,2-Pentanone
+0.0,Benzene,2-Butanone
+0.0,Benzene,2-Butanol
+0.0,Benzene,1-Propanol
+0.0,Benzene,1-Pentanol
+0.0,Benzene,1-Hexanol
+0.0,Benzene,1-Butanol
+0.0,Benzene,"1,4-Dioxane"
+0.0,Benzene,"1,2-Dichloroethane"
+0.0,Benzene,"1,1,1,2-Tetrachloroethane"
+0.0,Acetonitrile,Dichloromethane
+0.0,Acetonitrile,Chloroform
+0.0,Acetonitrile,Chlorobenzene
+0.0,Acetonitrile,"1,2-Dichloroethane"
+0.0,Acetone,Tetrahydrofuran
+0.0,Acetone,Dichloromethane
+0.0,Acetone,Cyclohexane
+0.0,Acetone,Chloroform
+0.0,Acetone,Chlorobenzene
+0.0,Acetone,Benzene
+0.0,Acetone,"1,4-Dioxane"
+0.0,Acetone,"1,2-Dichloroethane"
+0.0,Acetone,"1,1,1,2-Tetrachloroethane"
+0.0,Acetic acid,Tetrahydrofuran
+0.0,Acetic acid,Dichloromethane
+0.0,Acetic acid,Cyclohexane
+0.0,Acetic acid,Chloroform
+0.0,Acetic acid,"1,4-Dioxane"
+0.0,Acetic acid,"1,2-Dichloroethane"
+0.0,Acetic acid,"1,1,1,2-Tetrachloroethane"
+0.0,2-Propanol,Tetrahydrofuran
+0.0,2-Propanol,Dichloromethane
+0.0,2-Propanol,Cyclohexanone
+0.0,2-Propanol,Chlorobenzene
+0.0,2-Propanol,"1,4-Dioxane"
+0.0,2-Propanol,"1,2-Dichloroethane"
+0.0,2-Pentanone,Chloroform
+0.0,2-Pentanone,Chlorobenzene
+0.0,2-Pentanone,"1,4-Dioxane"
+0.0,2-Butanone,Tetrahydrofuran
+0.0,2-Butanone,Chloroform
+0.0,2-Butanone,Chlorobenzene
+0.0,2-Butanone,"1,4-Dioxane"
+0.0,2-Butanol,Tetrahydrofuran
+0.0,2-Butanol,Cyclohexanone
+0.0,2-Butanol,Chlorobenzene
+0.0,2-Butanol,"1,4-Dioxane"
+0.0,1-Propanol,Tetrahydrofuran
+0.0,1-Propanol,Cyclohexanone
+0.0,1-Propanol,Chloroform
+0.0,1-Propanol,Chlorobenzene
+0.0,1-Propanol,"1,4-Dioxane"
+0.0,1-Pentanol,Tetrahydrofuran
+0.0,1-Pentanol,Cyclohexanone
+0.0,1-Pentanol,Chloroform
+0.0,1-Pentanol,Chlorobenzene
+0.0,1-Pentanol,"1,4-Dioxane"
+0.0,1-Hexanol,Tetrahydrofuran
+0.0,1-Hexanol,Cyclohexanone
+0.0,1-Hexanol,Chloroform
+0.0,1-Hexanol,Chlorobenzene
+0.0,1-Hexanol,"1,4-Dioxane"
+0.0,1-Butanol,Tetrahydrofuran
+0.0,1-Butanol,Cyclohexanone
+0.0,1-Butanol,Chloroform
+0.0,1-Butanol,Chlorobenzene
+0.0,1-Butanol,"1,4-Dioxane"
+0.0,"1,4-Dioxane",p-Xylene
+0.0,"1,4-Dioxane",o-Xylene
+0.0,"1,4-Dioxane",m-Xylene
+0.0,"1,4-Dioxane",Toluene
+0.0,"1,4-Dioxane",Propionitrile
+0.0,"1,4-Dioxane",Octane
+0.0,"1,4-Dioxane",MTBE
+0.0,"1,4-Dioxane",Isooctane
+0.0,"1,4-Dioxane",Hexane
+0.0,"1,4-Dioxane",Heptane
+0.0,"1,4-Dioxane",Ethylbenzene
+0.0,"1,4-Dioxane",Diglyme
+0.0,"1,4-Dioxane",Dichloromethane
+0.0,"1,4-Dioxane",DMSO
+0.0,"1,4-Dioxane",DMF
+0.0,"1,4-Dioxane",Chloroform
+0.0,"1,4-Dioxane",Chlorobenzene
+0.0,"1,4-Dioxane",Acetonitrile
+0.0,"1,4-Dioxane","1,2-Dichloroethane"
+0.0,"1,2-Dichloroethane",NMP
+0.0,"1,2-Dichloroethane",DMSO
+0.0,"1,2-Dichloroethane",DMF
+0.0,"1,1,1,2-Tetrachloroethane",p-Xylene
+0.0,"1,1,1,2-Tetrachloroethane",o-Xylene
+0.0,"1,1,1,2-Tetrachloroethane",m-Xylene
+0.0,"1,1,1,2-Tetrachloroethane",Toluene
+0.0,"1,1,1,2-Tetrachloroethane",Tetrahydrofuran
+0.0,"1,1,1,2-Tetrachloroethane",NMP
+0.0,"1,1,1,2-Tetrachloroethane",Methylcyclohexane
+0.0,"1,1,1,2-Tetrachloroethane",Methyl acetate
+0.0,"1,1,1,2-Tetrachloroethane",DMSO
+0.0,"1,1,1,2-Tetrachloroethane",DMF
+0.0,"1,1,1,2-Tetrachloroethane",Cyclohexanone
+0.0,"1,1,1,2-Tetrachloroethane",Acetonitrile
+0.0,"1,1,1,2-Tetrachloroethane",2-Propanol
+0.0,"1,1,1,2-Tetrachloroethane","1,4-Dioxane"

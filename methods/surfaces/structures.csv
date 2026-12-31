@@ -1,0 +1,51 @@
+molecule_id,name,smiles,cas_number,functional_group
+1,Water,O,7732-18-5,water
+2,Methanol,CO,67-56-1,alcohol
+3,Ethanol,CCO,64-17-5,alcohol
+4,Acetone,CC(=O)C,67-64-1,ketone
+5,Acetic acid,CC(=O)O,64-19-7,acid
+6,Benzene,c1ccccc1,71-43-2,aromatic
+7,Cyclohexane,C1CCCCC1,110-82-7,alkane
+8,"1,1,1,2-Tetrachloroethane",ClCC(Cl)(Cl)Cl,630-20-6,halocarbon
+9,1-Propanol,CCCO,71-23-8,alcohol
+10,2-Propanol,CC(O)C,67-63-0,alcohol
+11,1-Butanol,CCCCO,71-36-3,alcohol
+12,2-Butanol,CCC(O)C,78-92-2,alcohol
+13,Isobutanol,CC(C)CO,78-83-1,alcohol
+14,1-Pentanol,CCCCCO,71-41-0,alcohol
+15,1-Hexanol,CCCCCCO,111-27-3,alcohol
+16,Ethylene glycol,OCCO,107-21-1,diol
+17,Glycerol,OCC(O)CO,56-81-5,triol
+18,2-Butanone,CCC(=O)C,78-93-3,ketone
+19,2-Pentanone,CCCC(=O)C,107-87-9,ketone
+20,Cyclohexanone,O=C1CCCCC1,108-94-1,ketone
+21,Methyl acetate,CC(=O)OC,79-20-9,ester
+22,Ethyl acetate,CC(=O)OCC,141-78-6,ester
+23,Propyl acetate,CC(=O)OCCC,109-60-4,ester
+24,Butyl acetate,CC(=O)OCCCC,123-86-4,ester
+25,Ethyl propionate,CCC(=O)OCC,105-37-3,ester
+26,Diethyl ether,CCOCC,60-29-7,ether
+27,Tetrahydrofuran,C1CCOC1,109-99-9,ether
+28,"1,4-Dioxane",O1CCOCC1,123-91-1,ether
+29,MTBE,COC(C)(C)C,1634-04-4,ether
+30,Diglyme,COCCOCCOC,111-96-6,ether
+31,Pentane,CCCCC,109-66-0,alkane
+32,Hexane,CCCCCC,110-54-3,alkane
+33,Heptane,CCCCCCC,142-82-5,alkane
+34,Octane,CCCCCCCC,111-65-9,alkane
+35,Isooctane,CC(C)CC(C)(C)C,540-84-1,alkane
+36,Methylcyclohexane,CC1CCCCC1,108-87-2,alkane
+37,Toluene,Cc1ccccc1,108-88-3,aromatic
+38,Ethylbenzene,CCc1ccccc1,100-41-4,aromatic
+39,o-Xylene,Cc1ccccc1C,95-47-6,aromatic
+40,m-Xylene,Cc1cccc(C)c1,108-38-3,aromatic
+41,p-Xylene,Cc1ccc(C)cc1,106-42-3,aromatic
+42,Acetonitrile,CC#N,75-05-8,nitrile
+43,Propionitrile,CCC#N,107-12-0,nitrile
+44,Dichloromethane,ClCCl,75-09-2,halocarbon
+45,Chloroform,ClC(Cl)Cl,67-66-3,halocarbon
+46,"1,2-Dichloroethane",ClCCCl,107-06-2,halocarbon
+47,Chlorobenzene,Clc1ccccc1,108-90-7,halocarbon
+48,DMF,CN(C)C=O,68-12-2,amide
+49,DMSO,CS(=O)C,67-68-5,sulfoxide
+50,NMP,CN1CCCC1=O,872-50-4,amide
